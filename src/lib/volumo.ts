@@ -114,8 +114,9 @@ export function extractTracks(html: string, fallbackGenre?: string): Track[] {
     const keyText = pick(block, /data-test-id="keysign"[^>]*>\s*([^<]{1,30})</i)
     // The CSS-module prefix is a build hash ("TrackSecondaryData_genre" became
     // "dmkVJq_genre" in November 2026), so only the "_genre" suffix is trusted.
-    // The word boundary keeps the chart header's "_genres" list out.
-    const genre = pick(block, /class="[^"]*_genre\b[^"]*"\s+href="\/[^"]+"\s*>([^<]{1,60})</i)
+    // The old form carried a hash after it ("_genre___QkPF"); the letter guard
+    // keeps the chart header's "_genres" list out.
+    const genre = pick(block, /class="[^"]*_genre(?![a-z])[^"]*"\s+href="\/[^"]+"\s*>([^<]{1,60})</i)
     const duration = parseDuration(pick(block, /data-test-id="duration"[^>]*>\s*([0-9:]{3,8})</i))
 
     const bpm = bpmText ? Number.parseFloat(bpmText) : Number.NaN
