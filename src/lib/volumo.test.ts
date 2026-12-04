@@ -115,6 +115,21 @@ describe('extractTracks', () => {
     expect(extractTracks(broken, 'Techno')[0].genre).toBe('Techno')
   })
 
+  it('tür sınıfının önekini değiştirse de türü okur', () => {
+    // Kasım 2026'da sınıf "TrackSecondaryData_genre"den karma önekli "dmkVJq_genre"e döndü.
+    const row =
+      '<a href="/track/7-yeni">Yeni</a>' +
+      '<a class="bmKe2G_root dNgk3G_secondary dmkVJq_genre" href="/tech-house">Tech House</a>'
+    expect(extractTracks(row)[0].genre).toBe('Tech House')
+  })
+
+  it('liste başlığındaki tür listesini parçaya yazmaz', () => {
+    const row =
+      '<a href="/track/8-baslik">Başlık</a>' +
+      '<div class="_8eqB5a_genres"><a class="dNgk3G_secondary _8eqB5a_genres" href="/house">House</a></div>'
+    expect(extractTracks(row, 'Techno')[0].genre).toBe('Techno')
+  })
+
   it('aynı girdi aynı çıktıyı verir', () => {
     expect(extractTracks(fixture)).toEqual(tracks)
   })
