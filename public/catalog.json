@@ -1,8 +1,4218 @@
 {
-  "updatedAt": "2026-11-02T14:32:50.771Z",
+  "updatedAt": "2026-12-04T08:09:07.867Z",
   "source": "volumo",
   "strategy": "volumo-chart",
   "tracks": [
+    {
+      "id": "vl:6751735",
+      "title": "Señorita Bonita (Extended Version)",
+      "artist": "Cyava",
+      "bpm": 129,
+      "key": "3B",
+      "genre": "Tech House",
+      "duration": 358,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6740113",
+      "title": "Got Reason (Original Mix)",
+      "artist": "Bizza, FLORENTIA",
+      "bpm": 128,
+      "key": "2B",
+      "genre": "Tech House",
+      "duration": 346,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6760600",
+      "title": "Girls Are Dancin&#x27; (Extended Mix)",
+      "artist": "Don Diablo",
+      "bpm": 133,
+      "key": "5A",
+      "genre": "House",
+      "duration": 253,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6771175",
+      "title": "All On You (Original Mix)",
+      "artist": "Ammo Avenue",
+      "bpm": 130,
+      "key": "4A",
+      "genre": "Tech House",
+      "duration": 210,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6667904",
+      "title": "Echo Reverb (Ssero Remix)",
+      "artist": "Julian Collazos",
+      "bpm": 128,
+      "key": "1A",
+      "genre": "Tech House",
+      "duration": 366,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6748977",
+      "title": "Strike Flow (Original Mix)",
+      "artist": "Angel Mnez",
+      "bpm": 128,
+      "key": "10A",
+      "genre": "House",
+      "duration": 300,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6747990",
+      "title": "Keep Me Focused (Extended Mix)",
+      "artist": "Cyava",
+      "bpm": 130,
+      "key": "7B",
+      "genre": "House",
+      "duration": 312,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6343010",
+      "title": "Performance",
+      "artist": "Joëlla Jackson",
+      "bpm": 128,
+      "key": "11B",
+      "genre": "Tech House",
+      "duration": 316,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6788414",
+      "title": "Jungle Love (Original Mix)",
+      "artist": "Inflair",
+      "bpm": 128,
+      "key": "4A",
+      "genre": "Tech House",
+      "duration": 331,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:3096163",
+      "title": "Baby Girl (Original Mix)",
+      "artist": "Ninetree",
+      "bpm": 130,
+      "key": "8A",
+      "genre": "Tech House",
+      "duration": 384,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6329550",
+      "title": "Ju (Traumer Sunset Mix)",
+      "artist": "Traumer, Anton, antraum",
+      "bpm": 127,
+      "key": "10A",
+      "genre": "Deep House",
+      "duration": 349,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:1069544",
+      "title": "Duophonie (Club Mix)",
+      "artist": "Tour-Maubourg",
+      "bpm": 125,
+      "key": "12A",
+      "genre": "Deep House",
+      "duration": 375,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:3537526",
+      "title": "Dance Trippin (Original Mix)",
+      "artist": "Isaac Carter",
+      "bpm": 128,
+      "key": "9B",
+      "genre": "House",
+      "duration": 382,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6595213",
+      "title": "Tribute (Original Mix)",
+      "artist": "Federico Baracco",
+      "bpm": 123,
+      "key": "10A",
+      "genre": "House",
+      "duration": 337,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:4721733",
+      "title": "Don&#x27;t You Wanna Rock (Bass Groove Dub Mix) (Dino B)",
+      "artist": "Fallout",
+      "bpm": 120,
+      "key": "11A",
+      "genre": "House",
+      "duration": 271,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:5803488",
+      "title": "The Beat",
+      "artist": "Matias Aguayo",
+      "bpm": 128,
+      "key": "5A",
+      "genre": "Electronica",
+      "duration": 257,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:4952148",
+      "title": "Can&#x27;t Let You Go (Louie Vega & Josh Milan Truth Dub 1)",
+      "artist": "Loleatta Holloway",
+      "bpm": 128,
+      "key": "5A",
+      "genre": "Soulful House",
+      "duration": 702,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6328407",
+      "title": "Numero 5 (Rough Ride) (Nick Holder Trackheadz Remix)",
+      "artist": "Gianluca Pegoiani, Ann Saunderson",
+      "bpm": 122,
+      "key": "7A",
+      "genre": "Deep House",
+      "duration": 386,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6328413",
+      "title": "NOW (20 Years Mix)",
+      "artist": "Shield, Robytek, Sal P, Dennis Young",
+      "bpm": 128,
+      "key": "2B",
+      "genre": "House",
+      "duration": 339,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:3090196",
+      "title": "Certified (Original Mix)",
+      "artist": "Demi Riquísimo",
+      "bpm": 124,
+      "key": "3A",
+      "genre": "Deep House",
+      "duration": 405,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6869224",
+      "title": "Paradise Land (Original Mix)",
+      "artist": "Nicco (N.D)",
+      "bpm": 128,
+      "key": "5A",
+      "genre": "Indie Tech",
+      "duration": 332,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6775333",
+      "title": "Italo Girls 80 (Original Mix)",
+      "artist": "Dionigi",
+      "bpm": 120,
+      "key": "9B",
+      "genre": "Indie Dance / Dark Disco",
+      "duration": 356,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6374078",
+      "title": "I Like (Original Mix)",
+      "artist": "Piero Pirupa, Shield, The Egyptian Lover, Paris Brightledge",
+      "bpm": 126,
+      "key": "8A",
+      "genre": "House",
+      "duration": 310,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:3494092",
+      "title": "Pump it (Original Mix) feat. Foremost Poets (Robytek Vs Shield)",
+      "artist": "Robytek, Shield, Foremost Poets",
+      "bpm": 125,
+      "key": "4A",
+      "genre": "Dance / Pop",
+      "duration": 492,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6011193",
+      "title": "Your Turn Girl (Shonky & Dyed Soundorom Mix)",
+      "artist": "Lee Foss",
+      "bpm": 124,
+      "key": "11A",
+      "genre": "Deep House",
+      "duration": 411,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:3436750",
+      "title": "Propter (Original Mix)",
+      "artist": "Malin Genie",
+      "bpm": 126,
+      "key": "2A",
+      "genre": "Deep House",
+      "duration": 428,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:187283",
+      "title": "Rex one Saturday night!",
+      "artist": "Mr. G",
+      "bpm": 127,
+      "key": "4B",
+      "genre": "House",
+      "duration": 476,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:4311458",
+      "title": "Artificial Intelligence (Original Mix)",
+      "artist": "Pancratio",
+      "bpm": 130,
+      "key": "5A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 399,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:5995537",
+      "title": "Le Son Dancefloor",
+      "artist": "Sweely",
+      "bpm": 129,
+      "key": "1B",
+      "genre": "House",
+      "duration": 316,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6857868",
+      "title": "Wait a Minute",
+      "artist": "Davesoul, Giuseppe Cosca",
+      "bpm": 126,
+      "key": "3A",
+      "genre": "Tech House",
+      "duration": 229,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:5313006",
+      "title": "LA NOCHE (Original Mix)",
+      "artist": "Chris Lake, Skrillex, ANITA B QUEEN",
+      "bpm": 127,
+      "key": "4B",
+      "genre": "Tech House",
+      "duration": 212,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:3586403",
+      "title": "Un Sueño (Original Mix)",
+      "artist": "Jungle Jack, GAMEROLOCO",
+      "bpm": 127,
+      "key": "5A",
+      "genre": "Tech House",
+      "duration": 341,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6625599",
+      "title": "4Get The Girl (GUDFELLA & Jackie Hollander Extended Remix)",
+      "artist": "Route 94, GUDFELLA, Jackie Hollander",
+      "bpm": 128,
+      "key": "11A",
+      "genre": "Tech House",
+      "duration": 360,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6749509",
+      "title": "Freaks",
+      "artist": "Romeo Gabriel",
+      "bpm": 128,
+      "key": "3A",
+      "genre": "Tech House",
+      "duration": 268,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6781429",
+      "title": "Iba Kenichi (Extended Mix)",
+      "artist": "Elias R",
+      "bpm": 128,
+      "key": "10A",
+      "genre": "Tech House",
+      "duration": 330,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6809957",
+      "title": "So Sweet (Original Mix)",
+      "artist": "Joshwa",
+      "bpm": 133,
+      "key": "2A",
+      "genre": "Tech House",
+      "duration": 303,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6849287",
+      "title": "M.U.D (Original Mix)",
+      "artist": "Wheats",
+      "bpm": 129,
+      "key": "6A",
+      "genre": "Tech House",
+      "duration": 395,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6762086",
+      "title": "Pumping Jumping (Extended Mix)",
+      "artist": "Luke Andrews, Owen Andrews, FM From B",
+      "bpm": 131,
+      "key": "4B",
+      "genre": "Tech House",
+      "duration": 340,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6669959",
+      "title": "Born Slippy (Extended Mix)",
+      "artist": "Alessio Mosti",
+      "bpm": 130,
+      "key": "5B",
+      "genre": "Tech House",
+      "duration": 356,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6848739",
+      "title": "The Rhythm (Original Mix)",
+      "artist": "Simes",
+      "bpm": 130,
+      "key": "12A",
+      "genre": "House",
+      "duration": 343,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6763816",
+      "title": "Get Fonky",
+      "artist": "Tony Romera",
+      "bpm": 130,
+      "key": "9A",
+      "genre": "Tech House",
+      "duration": 339,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6797207",
+      "title": "Dub Sistema",
+      "artist": "Donnie Cosmo",
+      "bpm": 131,
+      "key": "6A",
+      "genre": "Tech House",
+      "duration": 405,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6797206",
+      "title": "Running Away",
+      "artist": "Donnie Cosmo",
+      "bpm": 131,
+      "key": "2A",
+      "genre": "Tech House",
+      "duration": 388,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6888940",
+      "title": "The Siren (Extended Mix)",
+      "artist": "Jordan Peak",
+      "bpm": 130,
+      "key": "9A",
+      "genre": "Tech House",
+      "duration": 384,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6889688",
+      "title": "Need To Know (Extended Mix)",
+      "artist": "Ben Horton",
+      "bpm": 130,
+      "key": "11A",
+      "genre": "Tech House",
+      "duration": 384,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6462580",
+      "title": "Sexy Mami",
+      "artist": "BOLO THE DJ, Vale",
+      "bpm": 130,
+      "key": "1A",
+      "genre": "Tech House",
+      "duration": 193,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6889759",
+      "title": "No Effort (Original Mix)",
+      "artist": "Se Balloz",
+      "bpm": 132,
+      "key": "4A",
+      "genre": "Tech House",
+      "duration": 251,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6889760",
+      "title": "Hypnotic Dance (Original Mix)",
+      "artist": "Se Balloz",
+      "bpm": 128,
+      "key": "3A",
+      "genre": "Indie Tech",
+      "duration": 271,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6889761",
+      "title": "Integrate (Original Mix)",
+      "artist": "Se Balloz",
+      "bpm": 124,
+      "key": "4A",
+      "genre": "Tech House",
+      "duration": 342,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6820328",
+      "title": "Penala (Original Mix)",
+      "artist": "Catsinka",
+      "bpm": 131,
+      "key": "5A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 344,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:2422084",
+      "title": "Enter the Club (Original Mix)",
+      "artist": "Catsinka",
+      "bpm": 128,
+      "key": "11B",
+      "genre": "Tech House",
+      "duration": 390,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6823333",
+      "title": "Debt Culture - Catsinka (remix)",
+      "artist": "Kristof L, Catsinka",
+      "bpm": 130,
+      "key": "9A",
+      "genre": "Tech House",
+      "duration": 420,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:2953152",
+      "title": "REGULATE",
+      "artist": "Catsinka",
+      "bpm": 131,
+      "key": "9A",
+      "genre": "Tech House",
+      "duration": 416,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6889267",
+      "title": "Hit Now (Original Mix)",
+      "artist": "Di Chiara Brothers",
+      "bpm": 133,
+      "key": "6A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 349,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:3669370",
+      "title": "Response (Original Mix)",
+      "artist": "Catsinka",
+      "bpm": 128,
+      "key": "3A",
+      "genre": "Tech House",
+      "duration": 427,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6826695",
+      "title": "Journey from a Robot",
+      "artist": "Andre Salmon",
+      "bpm": 124,
+      "key": "6A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 346,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:3957009",
+      "title": "Congos (Original Mix)",
+      "artist": "Catsinka",
+      "bpm": 126,
+      "key": "11A",
+      "genre": "Tech House",
+      "duration": 407,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6825936",
+      "title": "Diesel Funk",
+      "artist": "Huerta",
+      "bpm": 130,
+      "key": "5A",
+      "genre": "Tech House",
+      "duration": 356,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:3957008",
+      "title": "Universal Language (Original Mix)",
+      "artist": "Catsinka",
+      "bpm": 126,
+      "key": "8A",
+      "genre": "Tech House",
+      "duration": 416,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6890757",
+      "title": "You Are In My System feat. Troy Denari (Bask Day By Day Extended Remix)",
+      "artist": "Kerri Chandler, Dennis Quin, Troy Denari",
+      "bpm": 132,
+      "key": "2A",
+      "genre": "House",
+      "duration": 320,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6854271",
+      "title": "Ya Do What U Want",
+      "artist": "Luke Vecchio, J-OK",
+      "bpm": 128,
+      "key": "7A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 248,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6770549",
+      "title": "Crew One",
+      "artist": "The Apricots",
+      "bpm": 132,
+      "key": "3A",
+      "genre": "Tech House",
+      "duration": 333,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6877780",
+      "title": "No Edge (Original Mix)",
+      "artist": "Lis Sarroca",
+      "bpm": 130,
+      "key": "8A",
+      "genre": "House",
+      "duration": 389,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6868541",
+      "title": "In My Mind (Original Mix)",
+      "artist": "Lepaya",
+      "bpm": 126,
+      "key": "7A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 434,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6868417",
+      "title": "On That Love (Original Mix)",
+      "artist": "Baldo, Revivis",
+      "bpm": 130,
+      "key": "6A",
+      "genre": "House",
+      "duration": 430,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6868324",
+      "title": "Like That Now (Olivier Romero Remix)",
+      "artist": "San Dee",
+      "bpm": 130,
+      "key": "8B",
+      "genre": "Minimal / Deep Tech",
+      "duration": 436,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6868180",
+      "title": "L&#x27;essentiel (Original Mix)",
+      "artist": "R + R, Ricardo Villalobos, Roland Leesker",
+      "bpm": 134,
+      "key": "10B",
+      "genre": "House",
+      "duration": 619,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6658768",
+      "title": "Practice",
+      "artist": "Boulderhead",
+      "bpm": 134,
+      "key": "5A",
+      "genre": "Microhouse / Rominimal",
+      "duration": 333,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6875779",
+      "title": "Fjord",
+      "artist": "Alexis Cabrera",
+      "bpm": 126,
+      "key": "1B",
+      "genre": "Microhouse / Rominimal",
+      "duration": 464,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6770668",
+      "title": "Mystic Dog",
+      "artist": "G-Zip",
+      "bpm": 127,
+      "key": "8B",
+      "genre": "Minimal / Deep Tech",
+      "duration": 322,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6868911",
+      "title": "Autistic Roses (Original Mix)",
+      "artist": "adnan (DE)",
+      "bpm": 126,
+      "key": "7A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 450,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6672255",
+      "title": "Low Voice",
+      "artist": "Sergio Blema",
+      "bpm": 129,
+      "key": "9B",
+      "genre": "Tech House",
+      "duration": 357,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6890013",
+      "title": "WORLDWIDE (Extended Mix)",
+      "artist": "PAWSA",
+      "bpm": 131,
+      "key": "10A",
+      "genre": "Tech House",
+      "duration": 341,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6811567",
+      "title": "Slide (Extended Mix)",
+      "artist": "Jake Bleu",
+      "bpm": 128,
+      "key": "2A",
+      "genre": "Indie Tech",
+      "duration": 324,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6787306",
+      "title": "Circles Thru My Mind (Original Mix)",
+      "artist": "Rendher",
+      "bpm": 128,
+      "key": "7B",
+      "genre": "Tech House",
+      "duration": 424,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6469614",
+      "title": "On Lock (Original Mix)",
+      "artist": "Javi Miramontes",
+      "bpm": 128,
+      "key": "1A",
+      "genre": "Tech House",
+      "duration": 300,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6347318",
+      "title": "Delights (Original Mix)",
+      "artist": "Crewcutz",
+      "bpm": 130,
+      "key": "9A",
+      "genre": "Tech House",
+      "duration": 339,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6684305",
+      "title": "SEXY (Original Mix)",
+      "artist": "SIK&SEM, Diego Teran",
+      "bpm": 128,
+      "key": "9A",
+      "genre": "Tech House",
+      "duration": 315,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6747655",
+      "title": "Disco Jungle (Extended Mix)",
+      "artist": "Crewcutz",
+      "bpm": 130,
+      "key": "9A",
+      "genre": "Tech House",
+      "duration": 384,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6542389",
+      "title": "Yeah Get i7 (Original Mix)",
+      "artist": "Bizen Lopez",
+      "bpm": 130,
+      "key": "11A",
+      "genre": "Tech House",
+      "duration": 369,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6811111",
+      "title": "Lezgo Back (Original Mix)",
+      "artist": "YOUniverse (IT)",
+      "bpm": 128,
+      "key": "1A",
+      "genre": "Tech House",
+      "duration": 332,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6889533",
+      "title": "Handz Up (Original Mix)",
+      "artist": "Rhoowax, ADEZ (NL)",
+      "bpm": 129,
+      "key": "4B",
+      "genre": "Tech House",
+      "duration": 335,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6889534",
+      "title": "I Feel Good (Original Mix)",
+      "artist": "Rhoowax",
+      "bpm": 130,
+      "key": "6B",
+      "genre": "Tech House",
+      "duration": 312,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6889535",
+      "title": "WFM (Original Mix)",
+      "artist": "Rhoowax",
+      "bpm": 130,
+      "key": "7A",
+      "genre": "House",
+      "duration": 297,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6867779",
+      "title": "Need I Say More (Original Mix)",
+      "artist": "Joey Daniel",
+      "bpm": 128,
+      "key": "8A",
+      "genre": "House",
+      "duration": 382,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6810336",
+      "title": "Who Cares (Original Mix)",
+      "artist": "Piem",
+      "bpm": 129,
+      "key": "7A",
+      "genre": "Tech House",
+      "duration": 360,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6212689",
+      "title": "Bombdiggidy (Original Mix)",
+      "artist": "Foynez",
+      "bpm": 130,
+      "key": "8A",
+      "genre": "House",
+      "duration": 387,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6674848",
+      "title": "Come Get Up (Extended Mix)",
+      "artist": "Butch, Santos",
+      "bpm": 126,
+      "key": "8A",
+      "genre": "House",
+      "duration": 467,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6468491",
+      "title": "Bahia (Original Mix)",
+      "artist": "Nick Curly",
+      "bpm": 128,
+      "key": "7A",
+      "genre": "Deep House",
+      "duration": 422,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6684486",
+      "title": "Dreams (Original Mix)",
+      "artist": "FIRZA",
+      "bpm": 129,
+      "key": "11A",
+      "genre": "House",
+      "duration": 344,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6629326",
+      "title": "Bring That Beat Back (Original Mix)",
+      "artist": "AMMIL",
+      "bpm": 130,
+      "key": "2A",
+      "genre": "Tech House",
+      "duration": 208,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6810506",
+      "title": "Astral Journey (Original Mix)",
+      "artist": "E.T.H (Italy), Palmiz",
+      "bpm": 130,
+      "key": "4A",
+      "genre": "House",
+      "duration": 356,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6709096",
+      "title": "You Freakz (Original Mix)",
+      "artist": "PARAMIDA",
+      "bpm": 130,
+      "key": "4A",
+      "genre": "House",
+      "duration": 421,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:3519301",
+      "title": "We Are Not The Plan (Original Mix)",
+      "artist": "Mennie",
+      "bpm": 128,
+      "key": "8A",
+      "genre": "Tech House",
+      "duration": 343,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6867674",
+      "title": "Zoolander (Extended Mix)",
+      "artist": "Beave",
+      "bpm": 132,
+      "key": "9A",
+      "genre": "Tech House",
+      "duration": 396,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6810507",
+      "title": "Burian (Original Mix)",
+      "artist": "E.T.H (Italy), Palmiz",
+      "bpm": 130,
+      "key": "4A",
+      "genre": "House",
+      "duration": 417,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6351721",
+      "title": "Believe in Me",
+      "artist": "Baris Bicakci",
+      "bpm": 129,
+      "key": "4B",
+      "genre": "Progressive House",
+      "duration": 468,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:2693044",
+      "title": "Let There Be Dance Music (Close Proximity)",
+      "artist": "Close Proximity, Essy",
+      "bpm": 134,
+      "key": "3A",
+      "genre": "Trance",
+      "duration": 200,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:2501892",
+      "title": "Free Your Mind",
+      "artist": "Eden Burns",
+      "bpm": 124,
+      "key": "8B",
+      "genre": "Minimal / Deep Tech",
+      "duration": 307,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6869333",
+      "title": "All Around (Original Mix)",
+      "artist": "Dan Fresco",
+      "bpm": 130,
+      "key": "9A",
+      "genre": "House",
+      "duration": 370,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6810508",
+      "title": "Astral Journey (Beno Garcia Remix)",
+      "artist": "E.T.H (Italy), Palmiz",
+      "bpm": 128,
+      "key": "9A",
+      "genre": "House",
+      "duration": 394,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:4311457",
+      "title": "A Never Ending Story (Original Mix)",
+      "artist": "Pancratio",
+      "bpm": 130,
+      "key": "11A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 468,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6867824",
+      "title": "Musiq (Original Mix)",
+      "artist": "Andrea Oliva",
+      "bpm": 122,
+      "key": "6A",
+      "genre": "House",
+      "duration": 364,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6732834",
+      "title": "Fire in the Sky feat. Klavdia (Jason Padrone Extended Remix)",
+      "artist": "Valeron, Jason Padrone, Klavdia",
+      "bpm": 122,
+      "key": "6A",
+      "genre": "Afro House",
+      "duration": 336,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6849409",
+      "title": "Awe (Original Mix)",
+      "artist": "Dum K, Sevenkey",
+      "bpm": 122,
+      "key": "6A",
+      "genre": "Afro House",
+      "duration": 255,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6800764",
+      "title": "Esta Vida (Extended Mix)",
+      "artist": "Lucca Saettone",
+      "bpm": 120,
+      "key": "8A",
+      "genre": "Afro House",
+      "duration": 305,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6848416",
+      "title": "Amara (Extended Mix)",
+      "artist": "Badbwoy, Palane",
+      "bpm": 122,
+      "key": "8A",
+      "genre": "Afro House",
+      "duration": 356,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6675342",
+      "title": "Get Over (Extended Mix)",
+      "artist": "Beobê, Max Joni",
+      "bpm": 120,
+      "key": "10A",
+      "genre": "Afro House",
+      "duration": 412,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6686831",
+      "title": "So Sweet (Extended Mix)",
+      "artist": "nüwo, klarrys",
+      "bpm": 122,
+      "key": "4A",
+      "genre": "Afro House",
+      "duration": 348,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6745228",
+      "title": "Inhliziyo feat. Dallien (Extended Mix)",
+      "artist": "RORSH feat. Dallien, RORSH, Dallien",
+      "bpm": 120,
+      "key": "3A",
+      "genre": "Afro House",
+      "duration": 323,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6867768",
+      "title": "Tramontar3 (Extended Mix)",
+      "artist": "Renk3f",
+      "bpm": 123,
+      "key": "8A",
+      "genre": "Afro House",
+      "duration": 421,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6770373",
+      "title": "Le Beau (Extended Mix)",
+      "artist": "Rafael Vilches, Danem (MX), Monastetiq",
+      "bpm": 128,
+      "key": "7A",
+      "genre": "Melodic House / Techno",
+      "duration": 380,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6654198",
+      "title": "Badaman (Extended Mix)",
+      "artist": "Two Are, Cuprite",
+      "bpm": 127,
+      "key": "1A",
+      "genre": "Melodic House / Techno",
+      "duration": 336,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6770374",
+      "title": "Don’t Stop (Extended Mix)",
+      "artist": "Double Disco",
+      "bpm": 128,
+      "key": "2B",
+      "genre": "Melodic House / Techno",
+      "duration": 290,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6476791",
+      "title": "Playa Rider (Extended Mix)",
+      "artist": "Monastetiq, RHYME",
+      "bpm": 125,
+      "key": "6B",
+      "genre": "Indie Dance / Dark Disco",
+      "duration": 309,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6770375",
+      "title": "Cadillac (Extended Mix)",
+      "artist": "Lola Kimchi (UA)",
+      "bpm": 126,
+      "key": "5A",
+      "genre": "Indie Dance / Dark Disco",
+      "duration": 304,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6653574",
+      "title": "Fracture",
+      "artist": "Time Beyond",
+      "bpm": 128,
+      "key": "3A",
+      "genre": "Melodic House / Techno",
+      "duration": 346,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6868647",
+      "title": "Papi (Extended Mix)",
+      "artist": "Kostyn",
+      "bpm": 128,
+      "key": "6A",
+      "genre": "Melodic House / Techno",
+      "duration": 285,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6471715",
+      "title": "I N A B (Extended Mix)",
+      "artist": "Artaria, Taly Shum",
+      "bpm": 126,
+      "key": "6A",
+      "genre": "Melodic House / Techno",
+      "duration": 279,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6718091",
+      "title": "Dance In The Pain (Extended Mix)",
+      "artist": "Carl Bee",
+      "bpm": 126,
+      "key": "6A",
+      "genre": "Melodic House / Techno",
+      "duration": 351,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6670073",
+      "title": "Poison (Extended Mix)",
+      "artist": "Kinree",
+      "bpm": 129,
+      "key": "7A",
+      "genre": "Bass House / Future House",
+      "duration": 315,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6770376",
+      "title": "Luna (Extended Mix)",
+      "artist": "Neumateria",
+      "bpm": 126,
+      "key": "7A",
+      "genre": "Melodic House / Techno",
+      "duration": 369,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6849262",
+      "title": "H25 (Extended Mix)",
+      "artist": "Saktu",
+      "bpm": 128,
+      "key": "4A",
+      "genre": "Deep House",
+      "duration": 398,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6745655",
+      "title": "All Cosmic Soul (Extended Mix)",
+      "artist": "Fedo",
+      "bpm": 127,
+      "key": "4A",
+      "genre": "Microhouse / Rominimal",
+      "duration": 480,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6679319",
+      "title": "Mango Sticky Beats (Extended Mix)",
+      "artist": "Saktu",
+      "bpm": 128,
+      "key": "4A",
+      "genre": "Deep House",
+      "duration": 424,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6745654",
+      "title": "44 Never again (Extended Mix)",
+      "artist": "Fedo",
+      "bpm": 126,
+      "key": "1B",
+      "genre": "Microhouse / Rominimal",
+      "duration": 428,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6813708",
+      "title": "Arollo (Original Mix)",
+      "artist": "Barut",
+      "bpm": 127,
+      "key": "8A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 401,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:5794418",
+      "title": "Badi (Extended Mix)",
+      "artist": "Saktu",
+      "bpm": 125,
+      "key": "11A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 400,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6717355",
+      "title": "Monday Disco (Djebali Remix)",
+      "artist": "Alvaro Medina",
+      "bpm": 126,
+      "key": "6A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 390,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:3632328",
+      "title": "Muted Glow (Extended Mix)",
+      "artist": "Saktu",
+      "bpm": 128,
+      "key": "5B",
+      "genre": "Microhouse / Rominimal",
+      "duration": 364,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6775140",
+      "title": "I need it now (Franco Cinelli Remix)",
+      "artist": "Nu Zau",
+      "bpm": 129,
+      "key": "5A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 508,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6813228",
+      "title": "CJ&#x27;s Place",
+      "artist": "Huerta",
+      "bpm": 130,
+      "key": "9A",
+      "genre": "Tech House",
+      "duration": 370,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6849261",
+      "title": "Space S (Extended Mix)",
+      "artist": "SCSI-9",
+      "bpm": 125,
+      "key": "4A",
+      "genre": "Deep House",
+      "duration": 470,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6816397",
+      "title": "Thinking of You (Blake Leisurely Extended Remix)",
+      "artist": "Bruce Grooves",
+      "bpm": 130,
+      "key": "11B",
+      "genre": "House",
+      "duration": 339,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6793786",
+      "title": "Blow Ya Mind (Beave & TYGE Extended Remix)",
+      "artist": "Lock &#x27;N Load",
+      "bpm": 129,
+      "key": "7A",
+      "genre": "Tech House",
+      "duration": 328,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6849904",
+      "title": "Wotchadid (Original Mix)",
+      "artist": "Pyralis",
+      "bpm": 128,
+      "key": "3B",
+      "genre": "Tech House",
+      "duration": 367,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6848412",
+      "title": "Expression (Original Mix)",
+      "artist": "Sante Sansone",
+      "bpm": 132,
+      "key": "8A",
+      "genre": "Tech House",
+      "duration": 320,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6755140",
+      "title": "Can&#x27;t Stop",
+      "artist": "Benha",
+      "bpm": 130,
+      "key": "4B",
+      "genre": "Tech House",
+      "duration": 312,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6799552",
+      "title": "Jungle Music (Extended Mix)",
+      "artist": "Alonz, Dahaman",
+      "bpm": 126,
+      "key": "9A",
+      "genre": "House",
+      "duration": 289,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6893586",
+      "title": "Feel The Night (Original Mix)",
+      "artist": "Iannam",
+      "bpm": 128,
+      "key": "2A",
+      "genre": "Tech House",
+      "duration": 371,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6893758",
+      "title": "I Gonna Get U H**H (Original Mix)",
+      "artist": "Aliberti",
+      "bpm": 130,
+      "key": "7B",
+      "genre": "Tech House",
+      "duration": 354,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6894900",
+      "title": "Stay Funk (Original Mix)",
+      "artist": "Ghezz",
+      "bpm": 126,
+      "key": "2A",
+      "genre": "Tech House",
+      "duration": 313,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6835889",
+      "title": "Mora",
+      "artist": "Tonino",
+      "bpm": 133,
+      "key": "7A",
+      "genre": "Melodic House / Techno",
+      "duration": 348,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6776223",
+      "title": "Strike",
+      "artist": "Aio, Nico Banfi",
+      "bpm": 132,
+      "key": "7A",
+      "genre": "Techno (Peak Time)",
+      "duration": 325,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6760863",
+      "title": "Hitman",
+      "artist": "Tonino",
+      "bpm": 130,
+      "key": "7A",
+      "genre": "Techno (Peak Time)",
+      "duration": 275,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6770588",
+      "title": "No Steady (Extended Mix)",
+      "artist": "Shabiki",
+      "bpm": 128,
+      "key": "5B",
+      "genre": "Techno (Peak Time)",
+      "duration": 301,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6799522",
+      "title": "Fractured Reality",
+      "artist": "SILSAN, vietzen",
+      "bpm": 130,
+      "key": "5A",
+      "genre": "Techno (Peak Time)",
+      "duration": 356,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6751134",
+      "title": "Dream Generator (Lampés Daytime Mix)",
+      "artist": "HIDDEN GEM., Lampe, Àmou",
+      "bpm": 128,
+      "key": "5A",
+      "genre": "Melodic House / Techno",
+      "duration": 311,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6799616",
+      "title": "Afrikan Bounce",
+      "artist": "Sabura, Cøral Negrø",
+      "bpm": 130,
+      "key": "9A",
+      "genre": "Techno (Peak Time)",
+      "duration": 339,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6771863",
+      "title": "Transition",
+      "artist": "Rad.Lez",
+      "bpm": 132,
+      "key": "9A",
+      "genre": "Techno (Peak Time)",
+      "duration": 411,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6348492",
+      "title": "Cotton Candy Eyes feat. Keybeaux (Extended Mix)",
+      "artist": "Fab Massimo, Keybeaux",
+      "bpm": 130,
+      "key": "6A",
+      "genre": "Indie Dance / Dark Disco",
+      "duration": 384,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6825893",
+      "title": "Shade Off",
+      "artist": "Gespona",
+      "bpm": 124,
+      "key": "5B",
+      "genre": "Melodic House / Techno",
+      "duration": 374,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:5657106",
+      "title": "Monroe (Original mix)",
+      "artist": "Discult Soundsystem",
+      "bpm": 126,
+      "key": "10A",
+      "genre": "Tech House",
+      "duration": 397,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6679052",
+      "title": "Small Fish",
+      "artist": "Manimogo",
+      "bpm": 124,
+      "key": "10A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 281,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6843572",
+      "title": "X Transmission (Original Mix)",
+      "artist": "Jasper James",
+      "bpm": 125,
+      "key": "8A",
+      "genre": "House",
+      "duration": 372,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6729205",
+      "title": "Get Together (Acid Mix)",
+      "artist": "Mikey V, Natural Rhythm",
+      "bpm": 124,
+      "key": "3A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 406,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6833456",
+      "title": "Inner Peace (Original Mix)",
+      "artist": "Saramago",
+      "bpm": 127,
+      "key": "8B",
+      "genre": "Minimal / Deep Tech",
+      "duration": 347,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6765420",
+      "title": "Conform (Beat Reduction)",
+      "artist": "Havantepe",
+      "bpm": 127,
+      "key": "4A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 433,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6765604",
+      "title": "DJ DMX - Payoff (Original)",
+      "artist": "DJ DMX",
+      "bpm": 125,
+      "key": "9B",
+      "genre": "House",
+      "duration": 310,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6859664",
+      "title": "X92 Cruiser (Original Mix)",
+      "artist": "Duncan Thomas",
+      "bpm": 130,
+      "key": "5A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 373,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6869450",
+      "title": "Feeling It (Original Mix)",
+      "artist": "Fabio Santos (NL)",
+      "bpm": 128,
+      "key": "6A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 367,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6887802",
+      "title": "Les enfants du bonheur",
+      "artist": "Yamen, EDA",
+      "bpm": 128,
+      "key": "9B",
+      "genre": "Minimal / Deep Tech",
+      "duration": 482,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6833204",
+      "title": "The Past Future",
+      "artist": "Olivier Romero",
+      "bpm": 130,
+      "key": "9B",
+      "genre": "Minimal / Deep Tech",
+      "duration": 562,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6868484",
+      "title": "Get A Move On (Extended Mix)",
+      "artist": "Watchers (UK)",
+      "bpm": 130,
+      "key": "3B",
+      "genre": "House",
+      "duration": 298,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6785496",
+      "title": "Moonstone (Okain Remix)",
+      "artist": "Dust Yard",
+      "bpm": 128,
+      "key": "6A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 392,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6821747",
+      "title": "Precaution feat. Etienné B",
+      "artist": "Agus Ferreyra, Etienné B",
+      "bpm": 130,
+      "key": "11A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 404,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6770851",
+      "title": "Taka (Ky William Remix)",
+      "artist": "Mona Matsuoka, Ky William",
+      "bpm": 128,
+      "key": "1A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 316,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6822413",
+      "title": "Majara",
+      "artist": "Sueezo",
+      "bpm": 128,
+      "key": "8B",
+      "genre": "Minimal / Deep Tech",
+      "duration": 386,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6822414",
+      "title": "System Chaos",
+      "artist": "Sueezo",
+      "bpm": 126,
+      "key": "5A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 491,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6868439",
+      "title": "Stronger (Original Mix)",
+      "artist": "Philip George",
+      "bpm": 132,
+      "key": "8B",
+      "genre": "Deep House",
+      "duration": 338,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6868440",
+      "title": "Direction (Original Mix)",
+      "artist": "Philip George",
+      "bpm": 132,
+      "key": "9A",
+      "genre": "Tech House",
+      "duration": 397,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6748921",
+      "title": "Runner (Original Mix)",
+      "artist": "Mundy",
+      "bpm": 130,
+      "key": "5A",
+      "genre": "UK Garage / 2-Step",
+      "duration": 369,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6890191",
+      "title": "Bells n&#x27; Whistles (Original Mix)",
+      "artist": "Ellis Garner",
+      "bpm": 132,
+      "key": "12B",
+      "genre": "Minimal / Deep Tech",
+      "duration": 323,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6879579",
+      "title": "Sun Rise (Original Mix)",
+      "artist": "Mike Sharon",
+      "bpm": 127,
+      "key": "11A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 370,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6890487",
+      "title": "Represent (Extended Mix)",
+      "artist": "Hep (CA), Aaron Kubina",
+      "bpm": 130,
+      "key": "9A",
+      "genre": "House",
+      "duration": 365,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6212662",
+      "title": "Cry No Tears (Original Mix)",
+      "artist": "Remmert",
+      "bpm": 132,
+      "key": "5A",
+      "genre": "House",
+      "duration": 338,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6440919",
+      "title": "Bumpin&#x27; (Original Mix)",
+      "artist": "Running Hot",
+      "bpm": 128,
+      "key": "3A",
+      "genre": "House",
+      "duration": 438,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6824814",
+      "title": "Work It Out (Original Mix)",
+      "artist": "Demi Riquísimo, Kepler.",
+      "bpm": 133,
+      "key": "3A",
+      "genre": "House",
+      "duration": 434,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6868423",
+      "title": "TAG (Original Mix)",
+      "artist": "Retromigration",
+      "bpm": 127,
+      "key": "10B",
+      "genre": "House",
+      "duration": 378,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6867780",
+      "title": "Move Around (Original Mix)",
+      "artist": "Joey Daniel",
+      "bpm": 128,
+      "key": "7A",
+      "genre": "House",
+      "duration": 382,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6781858",
+      "title": "Sweat It Out (Extended Mix)",
+      "artist": "TwoSlice",
+      "bpm": 130,
+      "key": "6A",
+      "genre": "House",
+      "duration": 385,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6717515",
+      "title": "The House Side (Original Mix)",
+      "artist": "Prunk",
+      "bpm": 131,
+      "key": "6A",
+      "genre": "Deep House",
+      "duration": 389,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6771917",
+      "title": "Full On",
+      "artist": "The Trip",
+      "bpm": 129,
+      "key": "1B",
+      "genre": "House",
+      "duration": 346,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6532453",
+      "title": "Vibration",
+      "artist": "The Trip",
+      "bpm": 130,
+      "key": "3A",
+      "genre": "House",
+      "duration": 373,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6849354",
+      "title": "Silty Echo (Original Mix)",
+      "artist": "Stones Taro",
+      "bpm": 116,
+      "key": "6A",
+      "genre": "Dubstep / Bass / Grime",
+      "duration": 143,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6833837",
+      "title": "Ashes On The Horizon (Original Mix)",
+      "artist": "Ramin Majlessi, Rawman",
+      "bpm": 127,
+      "key": "4A",
+      "genre": "Deep House",
+      "duration": 424,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6627369",
+      "title": "Aggression Instinct (Fantastic Man Remix)",
+      "artist": "Namastrange, Pletnev",
+      "bpm": 128,
+      "key": "6B",
+      "genre": "Tech House",
+      "duration": 396,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6833840",
+      "title": "No Signal Found (Original Mix)",
+      "artist": "Ramin Majlessi, Rawman",
+      "bpm": 127,
+      "key": "7B",
+      "genre": "Deep House",
+      "duration": 310,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6863498",
+      "title": "Uh Uh Ooh Ooh (Baker’s Recipe) (JKriv Remix)",
+      "artist": "Xavier Smith",
+      "bpm": 122,
+      "key": "5B",
+      "genre": "Nu-Disco / Soul / Funk",
+      "duration": 368,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6789633",
+      "title": "Reset",
+      "artist": "Wallace",
+      "bpm": 127,
+      "key": "1A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 402,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6833767",
+      "title": "Meraki (Original Mix)",
+      "artist": "Canavezzi",
+      "bpm": 125,
+      "key": "6A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 364,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6850047",
+      "title": "Whatever She Wants (YokoO Afterhours Love Mix)",
+      "artist": "YokoO, Haider Uppal",
+      "bpm": 127,
+      "key": "5A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 597,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6789637",
+      "title": "Master Spacer",
+      "artist": "Wallace",
+      "bpm": 125,
+      "key": "1B",
+      "genre": "Minimal / Deep Tech",
+      "duration": 340,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6846453",
+      "title": "Rheinruhrmantik",
+      "artist": "Hugo Helten",
+      "bpm": 122,
+      "key": "8A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 472,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6536950",
+      "title": "2010",
+      "artist": "David Heine, Konstantin Kost",
+      "bpm": 124,
+      "key": "2B",
+      "genre": "Minimal / Deep Tech",
+      "duration": 392,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6833855",
+      "title": "A Sky In A Line (Original Mix)",
+      "artist": "Peonia",
+      "bpm": 127,
+      "key": "7A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 485,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6829136",
+      "title": "The Mover (Original Mix)",
+      "artist": "SPENNEWYN",
+      "bpm": 122,
+      "key": "5A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 424,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6830762",
+      "title": "Sensity (Original Mix)",
+      "artist": "Samu Ramirez",
+      "bpm": 134,
+      "key": "3A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 351,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6850049",
+      "title": "Someone Else (Sublee Remix)",
+      "artist": "YokoO, Bobi Stevkovski",
+      "bpm": 126,
+      "key": "9A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 455,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6852162",
+      "title": "White Coat",
+      "artist": "Ledanits",
+      "bpm": 130,
+      "key": "9A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 489,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6833911",
+      "title": "Gou (Original Mix)",
+      "artist": "Hraach",
+      "bpm": 126,
+      "key": "10A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 367,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6754937",
+      "title": "Jazz That (Nandz Jr Remix)",
+      "artist": "Chosen (CL)",
+      "bpm": 126,
+      "key": "6A",
+      "genre": "Minimal / Deep Tech",
+      "duration": 464,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6792745",
+      "title": "Way Out Sound (Original Mix)",
+      "artist": "Andrey Balance",
+      "bpm": 125,
+      "key": "7B",
+      "genre": "Minimal / Deep Tech",
+      "duration": 387,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6876279",
+      "title": "Take Time",
+      "artist": "Case Of The Mondays",
+      "bpm": 128,
+      "key": "4A",
+      "genre": "Bass House / Future House",
+      "duration": 232,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6848860",
+      "title": "Ill Behavior (Extended Mix)",
+      "artist": "ESSE, A.D.O.R.",
+      "bpm": 130,
+      "key": "7A",
+      "genre": "Bass House / Future House",
+      "duration": 212,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6787955",
+      "title": "Diabolical",
+      "artist": "METODI",
+      "bpm": 132,
+      "key": "5B",
+      "genre": "Bass House / Future House",
+      "duration": 337,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6693298",
+      "title": "What Are You Doing",
+      "artist": "Anton Masliak",
+      "bpm": 126,
+      "key": "2A",
+      "genre": "Bass House / Future House",
+      "duration": 310,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6801158",
+      "title": "Poison",
+      "artist": "Leo Oliver",
+      "bpm": 133,
+      "key": "2B",
+      "genre": "Bass House / Future House",
+      "duration": 259,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6644185",
+      "title": "No Game",
+      "artist": "Ms Pika",
+      "bpm": 132,
+      "key": "5B",
+      "genre": "Bass House / Future House",
+      "duration": 305,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6701938",
+      "title": "Hustler (Extended Mix)",
+      "artist": "Touch The Sound",
+      "bpm": 128,
+      "key": "5B",
+      "genre": "Bass House / Future House",
+      "duration": 333,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6735164",
+      "title": "Room Shake (Extended Mix)",
+      "artist": "JUNTARO, HERZEN",
+      "bpm": 130,
+      "key": "11A",
+      "genre": "Bass House / Future House",
+      "duration": 280,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6665112",
+      "title": "Break Down (Extended Mix)",
+      "artist": "RDGO",
+      "bpm": 132,
+      "key": "4A",
+      "genre": "Bass House / Future House",
+      "duration": 261,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6658412",
+      "title": "High Fly",
+      "artist": "Hidden Empire",
+      "bpm": 130,
+      "key": "7B",
+      "genre": "Bass House / Future House",
+      "duration": 296,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6701145",
+      "title": "Watch Me (Extended Mix)",
+      "artist": "Chemical Disco, Enjooy",
+      "bpm": 131,
+      "key": "7A",
+      "genre": "Bass House / Future House",
+      "duration": 227,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6701342",
+      "title": "TIC TAC (Extended Mix)",
+      "artist": "Mattfire",
+      "bpm": 130,
+      "key": "6A",
+      "genre": "Bass House / Future House",
+      "duration": 206,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6647368",
+      "title": "Call My Girls (Extended Mix)",
+      "artist": "Habeeb",
+      "bpm": 131,
+      "key": "3A",
+      "genre": "Bass House / Future House",
+      "duration": 263,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6683260",
+      "title": "OUT OF MY HEAD (Extended Mix)",
+      "artist": "DONT BLINK",
+      "bpm": 128,
+      "key": "4A",
+      "genre": "Bass House / Future House",
+      "duration": 300,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6760698",
+      "title": "Fuse",
+      "artist": "Ggrossy, Kolyahorosh",
+      "bpm": 175,
+      "key": "12B",
+      "genre": "Drum and Bass",
+      "duration": 222,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6760701",
+      "title": "Danger Time (L Plus Remix)",
+      "artist": "Disaszt, TREi",
+      "bpm": 174,
+      "key": "7B",
+      "genre": "Drum and Bass",
+      "duration": 249,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6846767",
+      "title": "Boomtown Opening Ceremony 2026 - Remix feat. Rea & Kreed & Solo Banton & Eva Lazarus",
+      "artist": "So What, Rea, Kreed, Solo Banton, Eva Lazarus",
+      "bpm": 174,
+      "key": "4A",
+      "genre": "Drum and Bass",
+      "duration": 184,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6877575",
+      "title": "Babylon Club",
+      "artist": "DJ Hype, Tyke",
+      "bpm": 178,
+      "key": "7A",
+      "genre": "Drum and Bass",
+      "duration": 242,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6769562",
+      "title": "Nudge",
+      "artist": "SundayGrooves",
+      "bpm": 174,
+      "key": "4A",
+      "genre": "Drum and Bass",
+      "duration": 265,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6867910",
+      "title": "Badboy (Original Mix)",
+      "artist": "Selecta J-Man",
+      "bpm": 175,
+      "key": "9B",
+      "genre": "Drum and Bass",
+      "duration": 272,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6805077",
+      "title": "Dark Soul",
+      "artist": "Ego Trippin",
+      "bpm": 175,
+      "key": "6A",
+      "genre": "Drum and Bass",
+      "duration": 314,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6790827",
+      "title": "Push To Dist",
+      "artist": "Rouman",
+      "bpm": 175,
+      "key": "9A",
+      "genre": "Drum and Bass",
+      "duration": 244,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6795245",
+      "title": "Voices",
+      "artist": "Flash, Hexa",
+      "bpm": 175,
+      "key": "2A",
+      "genre": "Drum and Bass",
+      "duration": 197,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6858425",
+      "title": "Ready",
+      "artist": "Mann, Sub Killaz",
+      "bpm": 175,
+      "key": "4A",
+      "genre": "Drum and Bass",
+      "duration": 219,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6715914",
+      "title": "What Still Remains feat. Solvyn",
+      "artist": "Nicholas Vibes, Solvyn",
+      "bpm": 122,
+      "key": "6A",
+      "genre": "Melodic House / Techno",
+      "duration": 285,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6715915",
+      "title": "Ascend",
+      "artist": "Nicholas Vibes",
+      "bpm": 124,
+      "key": "5A",
+      "genre": "Melodic House / Techno",
+      "duration": 348,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6588606",
+      "title": "Night Fly",
+      "artist": "Matchy",
+      "bpm": 123,
+      "key": "12A",
+      "genre": "Melodic House / Techno",
+      "duration": 427,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6809724",
+      "title": "Good Time (Extended Mix)",
+      "artist": "Innarius, Sol Novaro, Paige",
+      "bpm": 122,
+      "key": "2A",
+      "genre": "Melodic House / Techno",
+      "duration": 362,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6595262",
+      "title": "Reste (Raxon Remix)",
+      "artist": "Noir, Olivier Giacomotto",
+      "bpm": 123,
+      "key": "5A",
+      "genre": "Melodic House / Techno",
+      "duration": 485,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6438595",
+      "title": "Darkest Nights (andhim Remix)",
+      "artist": "Yamil, Clemente",
+      "bpm": 123,
+      "key": "4A",
+      "genre": "Melodic House / Techno",
+      "duration": 396,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6788446",
+      "title": "No Touch (Original Mix)",
+      "artist": "SLIMFLO",
+      "bpm": 123,
+      "key": "7A",
+      "genre": "Melodic House / Techno",
+      "duration": 355,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6676147",
+      "title": "All I Need Is You",
+      "artist": "Innēr Sense (ofc)",
+      "bpm": 124,
+      "key": "8A",
+      "genre": "Melodic House / Techno",
+      "duration": 502,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6763618",
+      "title": "Closer",
+      "artist": "Mickey Dastinz, Chez Tropics, Two Lives",
+      "bpm": 123,
+      "key": "4A",
+      "genre": "Melodic House / Techno",
+      "duration": 366,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6791018",
+      "title": "Through The Darkness (Extended Mix)",
+      "artist": "IZOTOV, 8 MIRACLE, AMO:RA",
+      "bpm": 120,
+      "key": "10A",
+      "genre": "Melodic House / Techno",
+      "duration": 337,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6822917",
+      "title": "The Boss (Extended Mix)",
+      "artist": "Elvis Guetta, James Brown",
+      "bpm": 128,
+      "key": "4A",
+      "genre": "House",
+      "duration": 352,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6818791",
+      "title": "Party Games",
+      "artist": "St. David",
+      "bpm": 128,
+      "key": "10A",
+      "genre": "House",
+      "duration": 367,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6888225",
+      "title": "Loco (Extended Mix)",
+      "artist": "FONTI",
+      "bpm": 130,
+      "key": "1A",
+      "genre": "House",
+      "duration": 259,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6821380",
+      "title": "Most Precious Love feat. Barbara Tucker (Extended Mix)",
+      "artist": "Jasper Fioole, Ferra Black, Blaze, Barbara Tucker",
+      "bpm": 129,
+      "key": "6A",
+      "genre": "House",
+      "duration": 359,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6769504",
+      "title": "Feelings (Extended Mix)",
+      "artist": "Junior Jack, Mark Knight, James Hurr",
+      "bpm": 126,
+      "key": "9A",
+      "genre": "House",
+      "duration": 343,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6843573",
+      "title": "Bass Utility (Original Mix)",
+      "artist": "Jasper James",
+      "bpm": 130,
+      "key": "12A",
+      "genre": "House",
+      "duration": 328,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6868110",
+      "title": "Hear Me (Original Mix)",
+      "artist": "Chuck Daniels, Jason Hodges",
+      "bpm": 126,
+      "key": "7B",
+      "genre": "House",
+      "duration": 430,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6769455",
+      "title": "Soferra (Extended Mix)",
+      "artist": "MADMOSS",
+      "bpm": 129,
+      "key": "10B",
+      "genre": "House",
+      "duration": 269,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6867762",
+      "title": "If you can (Original Mix)",
+      "artist": "Alec Dienaar",
+      "bpm": 132,
+      "key": "5A",
+      "genre": "House",
+      "duration": 322,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6767159",
+      "title": "U & Me (Extended)",
+      "artist": "Archie Ward",
+      "bpm": 129,
+      "key": "5A",
+      "genre": "House",
+      "duration": 390,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6783766",
+      "title": "Pleasure From The Bass (Rooléh Extended Remix)",
+      "artist": "Tiga",
+      "bpm": 127,
+      "key": "9A",
+      "genre": "House",
+      "duration": 304,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6766462",
+      "title": "Elm (Lost A Shoe in 92 Extended Mix)",
+      "artist": "Dusky",
+      "bpm": 128,
+      "key": "9A",
+      "genre": "House",
+      "duration": 294,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6777888",
+      "title": "Good Life (Extended Mix)",
+      "artist": "Breach, Inner City",
+      "bpm": 128,
+      "key": "10A",
+      "genre": "House",
+      "duration": 257,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6770847",
+      "title": "Hold On feat. Athanasia (Extended Mix)",
+      "artist": "Random Soul, Athanasia",
+      "bpm": 124,
+      "key": "7A",
+      "genre": "House",
+      "duration": 364,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6830507",
+      "title": "Boom (Original Mix)",
+      "artist": "Elias Tabares",
+      "bpm": 127,
+      "key": "11A",
+      "genre": "House",
+      "duration": 364,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6764482",
+      "title": "Throw It Up (Extended Mix)",
+      "artist": "Piero Pirupa, Thomas Newson, Deetranada",
+      "bpm": 130,
+      "key": "4A",
+      "genre": "House",
+      "duration": 311,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6766464",
+      "title": "Cause That&#x27;s The Way (Extended Mix)",
+      "artist": "Saliva Commandos",
+      "bpm": 125,
+      "key": "5A",
+      "genre": "House",
+      "duration": 341,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6848781",
+      "title": "Another Luv (Original Mix)",
+      "artist": "Andre Zimmer",
+      "bpm": 126,
+      "key": "8A",
+      "genre": "House",
+      "duration": 384,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6886081",
+      "title": "One DB Up",
+      "artist": "Dj Split",
+      "bpm": 128,
+      "key": "4A",
+      "genre": "House",
+      "duration": 322,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6848681",
+      "title": "Wanna Be (Extended Mix)",
+      "artist": "Verso (UK)",
+      "bpm": 128,
+      "key": "10A",
+      "genre": "House",
+      "duration": 330,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6848909",
+      "title": "Love Me Right (Original Mix)",
+      "artist": "Magit Cacoon",
+      "bpm": 128,
+      "key": "10B",
+      "genre": "House",
+      "duration": 330,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6789497",
+      "title": "Psy-Op",
+      "artist": "Cromby",
+      "bpm": 134,
+      "key": "9B",
+      "genre": "House",
+      "duration": 300,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6806350",
+      "title": "I Luv U",
+      "artist": "Kiko Navarro & DJ Fudge, Kiko Navarro, DJ Fudge",
+      "bpm": 124,
+      "key": "8B",
+      "genre": "House",
+      "duration": 443,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6867927",
+      "title": "Telepathy (Original Mix)",
+      "artist": "S.U.R.E.",
+      "bpm": 132,
+      "key": "10A",
+      "genre": "House",
+      "duration": 310,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6771901",
+      "title": "APT. 1B (Trilogy Inc. Edit)",
+      "artist": "N.Y. House&#x27;n Authority",
+      "bpm": 125,
+      "key": "1A",
+      "genre": "House",
+      "duration": 311,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6846314",
+      "title": "Boogie Oogie Oogie feat. Tasha LaRae (Maurice Joshua House Flavors Mix)",
+      "artist": "Kim English, Maurice Joshua, Tasha LaRae",
+      "bpm": 126,
+      "key": "7A",
+      "genre": "House",
+      "duration": 373,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6870550",
+      "title": "Wait For You",
+      "artist": "Verso (UK)",
+      "bpm": 130,
+      "key": "8A",
+      "genre": "House",
+      "duration": 341,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6868419",
+      "title": "Eyes On Me (Original Mix)",
+      "artist": "Etienné B.",
+      "bpm": 129,
+      "key": "9B",
+      "genre": "House",
+      "duration": 394,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6888521",
+      "title": "Mother (Osadon Remix)",
+      "artist": "Paisley Jensen",
+      "bpm": 126,
+      "key": "6A",
+      "genre": "House",
+      "duration": 366,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6796687",
+      "title": "Say What? (Extended Mix)",
+      "artist": "ESSEL, SHERA",
+      "bpm": 126,
+      "key": "3B",
+      "genre": "House",
+      "duration": 342,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6813572",
+      "title": "Gotta Have It (Paul Woolford Extended Dub Remix)",
+      "artist": "Mass Medium",
+      "bpm": 138,
+      "key": "4B",
+      "genre": "House",
+      "duration": 316,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6754467",
+      "title": "Get Free feat. Katty Heath",
+      "artist": "Jon Billick, Katty Heath",
+      "bpm": 128,
+      "key": "4B",
+      "genre": "House",
+      "duration": 320,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6829641",
+      "title": "Don&#x27;t Look Back (Extended Mix)",
+      "artist": "ODF",
+      "bpm": 130,
+      "key": "4A",
+      "genre": "House",
+      "duration": 357,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6829075",
+      "title": "Check This Out (Original Mix)",
+      "artist": "Carlos Real",
+      "bpm": 134,
+      "key": "12A",
+      "genre": "House",
+      "duration": 361,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6829199",
+      "title": "Doin&#x27; It Different (Extended Mix)",
+      "artist": "GRIGGY, Fin Starr",
+      "bpm": 135,
+      "key": "12A",
+      "genre": "House",
+      "duration": 412,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6829751",
+      "title": "Use Me (Original Mix)",
+      "artist": "Garvin, J. Park",
+      "bpm": 130,
+      "key": "6A",
+      "genre": "House",
+      "duration": 243,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6829964",
+      "title": "By Your Side (Extended Mix)",
+      "artist": "Inflair",
+      "bpm": 126,
+      "key": "7B",
+      "genre": "House",
+      "duration": 398,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6829951",
+      "title": "Confess (Groove P Extended Remix)",
+      "artist": "Seamus Haji, ATFC",
+      "bpm": 123,
+      "key": "9A",
+      "genre": "House",
+      "duration": 320,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6829845",
+      "title": "Feeling Hot (Original Mix)",
+      "artist": "AMMIL",
+      "bpm": 131,
+      "key": "7A",
+      "genre": "House",
+      "duration": 388,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6721838",
+      "title": "Can I Help (Original Mix)",
+      "artist": "LAZARE",
+      "bpm": 126,
+      "key": "7A",
+      "genre": "House",
+      "duration": 327,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6830996",
+      "title": "I Can&#x27;t Help It (Original Mix)",
+      "artist": "Gabe Myles",
+      "bpm": 128,
+      "key": "5A",
+      "genre": "House",
+      "duration": 301,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6780906",
+      "title": "Feel It (Fimiani Extended Remix)",
+      "artist": "Sway-B",
+      "bpm": 126,
+      "key": "4A",
+      "genre": "House",
+      "duration": 337,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6831017",
+      "title": "Feel So Right (Extended Mix)",
+      "artist": "Jame Starck, Gabry Sangineto",
+      "bpm": 126,
+      "key": "10A",
+      "genre": "House",
+      "duration": 324,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6829942",
+      "title": "I Say (Original Mix)",
+      "artist": "Pinto (NYC)",
+      "bpm": 131,
+      "key": "4A",
+      "genre": "House",
+      "duration": 322,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6765930",
+      "title": "Good 2 Me",
+      "artist": "Najel Monteiro",
+      "bpm": 136,
+      "key": "7A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 282,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6844429",
+      "title": "Pact",
+      "artist": "Lasse, Vault Records",
+      "bpm": 137,
+      "key": "8B",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 309,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6807537",
+      "title": "Tears Will Dry",
+      "artist": "Ferdinger",
+      "bpm": 143,
+      "key": "12A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 338,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6765969",
+      "title": "My Last Goodbye",
+      "artist": "Tino Trøster",
+      "bpm": 138,
+      "key": "5A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 398,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6858552",
+      "title": "Machine Soul (Original Mix)",
+      "artist": "Degrand",
+      "bpm": 142,
+      "key": "9B",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 332,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6766076",
+      "title": "Offset Decay",
+      "artist": "Procombo",
+      "bpm": 140,
+      "key": "1A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 304,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6820007",
+      "title": "Sunken",
+      "artist": "Decka",
+      "bpm": 138,
+      "key": "3A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 336,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6835776",
+      "title": "Barely Here (MAURER Remix)",
+      "artist": "REACTANT, MAURER, BCCO",
+      "bpm": 143,
+      "key": "5A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 341,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6849837",
+      "title": "ELASTICA (Original Mix)",
+      "artist": "IGLO",
+      "bpm": 136,
+      "key": "2B",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 376,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6848205",
+      "title": "Ritmotion (Original Mix)",
+      "artist": "Alan Fitzpatrick",
+      "bpm": 138,
+      "key": "3A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 325,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6661219",
+      "title": "Rhizome",
+      "artist": "Vasen",
+      "bpm": 145,
+      "key": "7B",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 312,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6857430",
+      "title": "2nd Hot Take Of The Day",
+      "artist": "Gisura",
+      "bpm": 138,
+      "key": "6A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 337,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6850370",
+      "title": "Smokin",
+      "artist": "Böhm",
+      "bpm": 132,
+      "key": "4B",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 323,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6772548",
+      "title": "TIRED?",
+      "artist": "VILLA",
+      "bpm": 140,
+      "key": "5A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 301,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6766058",
+      "title": "Dub Chain",
+      "artist": "Cirkle",
+      "bpm": 140,
+      "key": "4A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 296,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6868177",
+      "title": "Entangled Circuits (Phase Fatale Remix)",
+      "artist": "Chris Liebing, Daniel Miller, Stubbleman, Terence Fixmer",
+      "bpm": 138,
+      "key": "3A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 342,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6807489",
+      "title": "How Its Done",
+      "artist": "Myk Derill",
+      "bpm": 130,
+      "key": "9B",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 289,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6822203",
+      "title": "Soldier | Predator",
+      "artist": "Jozef K",
+      "bpm": 126,
+      "key": "6A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 428,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6766602",
+      "title": "The witness (Original Mix)",
+      "artist": "Kid Riot",
+      "bpm": 138,
+      "key": "5B",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 337,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6758707",
+      "title": "Feedback",
+      "artist": "Vitorino",
+      "bpm": 140,
+      "key": "2A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 302,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6770548",
+      "title": "Pacific Trip",
+      "artist": "The Apricots",
+      "bpm": 134,
+      "key": "2B",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 357,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6776125",
+      "title": "AMOR (Stanislav Tolkachev remix)",
+      "artist": "Subtle Field, Stanislav Tolkachev",
+      "bpm": 140,
+      "key": "11B",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 350,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6772503",
+      "title": "Melomania",
+      "artist": "Dimi Angélis",
+      "bpm": 140,
+      "key": "9B",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 296,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6826272",
+      "title": "Lost Signal (Original Mix)",
+      "artist": "YÅ",
+      "bpm": 144,
+      "key": "7B",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 313,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6772439",
+      "title": "Sorcerer&#x27;s Cat",
+      "artist": "Nabbew",
+      "bpm": 139,
+      "key": "8B",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 392,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6817212",
+      "title": "Klinkklaar",
+      "artist": "Denn Punk",
+      "bpm": 140,
+      "key": "6B",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 309,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6781443",
+      "title": "Tukiozanami",
+      "artist": "Raho",
+      "bpm": 140,
+      "key": "4B",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 332,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6834699",
+      "title": "Rough Path",
+      "artist": "DRU, Synthlab Records",
+      "bpm": 140,
+      "key": "8B",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 267,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6786948",
+      "title": "Fausto (John Wick Remix)",
+      "artist": "Veiga",
+      "bpm": 140,
+      "key": "4B",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 363,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6830420",
+      "title": "The long Trip (Original Mix)",
+      "artist": "Jen Cruz",
+      "bpm": 142,
+      "key": "6A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 325,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6798972",
+      "title": "XX 30 A2",
+      "artist": "Esilum",
+      "bpm": 142,
+      "key": "9B",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 348,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6822507",
+      "title": "Structure",
+      "artist": "TVNG",
+      "bpm": 138,
+      "key": "9A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 335,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6829949",
+      "title": "Continual (Original Mix)",
+      "artist": "Skudge",
+      "bpm": 143,
+      "key": "11B",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 308,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6776145",
+      "title": "Abstract Life",
+      "artist": "Krist",
+      "bpm": 142,
+      "key": "8A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 270,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6831009",
+      "title": "Nunu (Original Mix)",
+      "artist": "Neila Edel",
+      "bpm": 141,
+      "key": "10A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 331,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6763801",
+      "title": "Bite The Bullet",
+      "artist": "Oliver Rosemann",
+      "bpm": 136,
+      "key": "11B",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 332,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6843744",
+      "title": "Charlie Won&#x27;t Come Down",
+      "artist": "Gary Beck",
+      "bpm": 144,
+      "key": "9A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 294,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6751698",
+      "title": "Ready for Work (Extended Mix)",
+      "artist": "Alejo Martin",
+      "bpm": 142,
+      "key": "9A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 325,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6836674",
+      "title": "Pursue (Original Mix)",
+      "artist": "MarAxe",
+      "bpm": 143,
+      "key": "3B",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 312,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6801110",
+      "title": "Burn",
+      "artist": "Yan Cook",
+      "bpm": 140,
+      "key": "8A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 322,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6818634",
+      "title": "Riders (Original Mix)",
+      "artist": "Dan Vaxx",
+      "bpm": 142,
+      "key": "9A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 360,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6826815",
+      "title": "Close To You",
+      "artist": "Introversion",
+      "bpm": 140,
+      "key": "1A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 345,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6855140",
+      "title": "Angry But Happy (Original Mix)",
+      "artist": "Javier Ho",
+      "bpm": 120,
+      "key": "11A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 390,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6848836",
+      "title": "Arrive (Original Mix)",
+      "artist": "Apture",
+      "bpm": 132,
+      "key": "8A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 343,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6857244",
+      "title": "Supernova",
+      "artist": "Jacopo Susini, Ricky Le Roy",
+      "bpm": 133,
+      "key": "4B",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 295,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6848438",
+      "title": "Dark Matter (Original Mix)",
+      "artist": "Filterheadz",
+      "bpm": 141,
+      "key": "7A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 374,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6812492",
+      "title": "Beyond the Tide",
+      "artist": "Lewis Fautzi",
+      "bpm": 138,
+      "key": "7A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 306,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6781212",
+      "title": "Isolated Process (Original Mix)",
+      "artist": "Bedez",
+      "bpm": 145,
+      "key": "8A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 370,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6745845",
+      "title": "Friction (Extended Mix)",
+      "artist": "Microvibez, Rein (NL)",
+      "bpm": 136,
+      "key": "6A",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 412,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6848357",
+      "title": "Sonidazo (Original Mix)",
+      "artist": "TimeKube",
+      "bpm": 143,
+      "key": "5B",
+      "genre": "Techno (Raw, Deep, Dub)",
+      "duration": 297,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6829536",
+      "title": "Haha (Extended Mix)",
+      "artist": "Reboot",
+      "bpm": 129,
+      "key": "4A",
+      "genre": "Tech House",
+      "duration": 374,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6817601",
+      "title": "Elrow (VIP Mix - Extended Version)",
+      "artist": "Matthias Tanzmann",
+      "bpm": 129,
+      "key": "4B",
+      "genre": "Tech House",
+      "duration": 359,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6744659",
+      "title": "Can Ya Really Feel Me? (Original Mix)",
+      "artist": "Louie Fresco",
+      "bpm": 130,
+      "key": "8A",
+      "genre": "Tech House",
+      "duration": 388,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6817418",
+      "title": "Rinse & Repeat (Again)",
+      "artist": "Kolter, Riton",
+      "bpm": 132,
+      "key": "12A",
+      "genre": "Tech House",
+      "duration": 369,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6835876",
+      "title": "You Not Ready (Extended Mix)",
+      "artist": "Andrea Serra (ITA), DAN (IT)",
+      "bpm": 128,
+      "key": "10B",
+      "genre": "Tech House",
+      "duration": 436,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6867931",
+      "title": "CHECKUP (Original Mix)",
+      "artist": "PurseFurst",
+      "bpm": 132,
+      "key": "9A",
+      "genre": "Tech House",
+      "duration": 254,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6889190",
+      "title": "Eyes Wide Open (Original Mix)",
+      "artist": "Toman",
+      "bpm": 128,
+      "key": "4A",
+      "genre": "Tech House",
+      "duration": 383,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6776872",
+      "title": "Apaga La Luz (Extended Mix)",
+      "artist": "Castion",
+      "bpm": 128,
+      "key": "1B",
+      "genre": "Tech House",
+      "duration": 315,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6796692",
+      "title": "Turn It Louder (Extended Mix)",
+      "artist": "Piero Pirupa, Pizar (IT)",
+      "bpm": 130,
+      "key": "7A",
+      "genre": "Tech House",
+      "duration": 223,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6819476",
+      "title": "The Chug feat. Steve “Silk” Hurley (Extended Mix)",
+      "artist": "Deep Dish, Steve “Silk” Hurley",
+      "bpm": 128,
+      "key": "5A",
+      "genre": "Tech House",
+      "duration": 338,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6848982",
+      "title": "2 steppin&#x27; man (Original Mix)",
+      "artist": "James View",
+      "bpm": 133,
+      "key": "9B",
+      "genre": "Tech House",
+      "duration": 352,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6849930",
+      "title": "Vibe & Step (Extended Mix)",
+      "artist": "Last Value, Marcus Cito",
+      "bpm": 130,
+      "key": "9A",
+      "genre": "Tech House",
+      "duration": 310,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6849371",
+      "title": "Boombox (Original Mix)",
+      "artist": "Dompe",
+      "bpm": 128,
+      "key": "3A",
+      "genre": "Tech House",
+      "duration": 330,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6849559",
+      "title": "Where To Begin (Original Mix)",
+      "artist": "RDL.wav",
+      "bpm": 128,
+      "key": "7A",
+      "genre": "Tech House",
+      "duration": 322,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6813225",
+      "title": "Pan&#x27;s Grotto Jam",
+      "artist": "Huerta",
+      "bpm": 132,
+      "key": "8A",
+      "genre": "Tech House",
+      "duration": 400,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6803563",
+      "title": "Do It Like This (Extended Mix)",
+      "artist": "Mallen (UK)",
+      "bpm": 131,
+      "key": "6A",
+      "genre": "Tech House",
+      "duration": 337,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6804928",
+      "title": "Wats It Gonna B (Extended Mix)",
+      "artist": "AJ Hudson",
+      "bpm": 128,
+      "key": "10A",
+      "genre": "Tech House",
+      "duration": 232,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6829073",
+      "title": "Frequency (Original Mix)",
+      "artist": "Carlos Real",
+      "bpm": 133,
+      "key": "7A",
+      "genre": "Tech House",
+      "duration": 294,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6725160",
+      "title": "The Bass Goes Boom (Original Mix)",
+      "artist": "Ghezz",
+      "bpm": 128,
+      "key": "9A",
+      "genre": "Tech House",
+      "duration": 303,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6829850",
+      "title": "Rock My Bass (Original Mix)",
+      "artist": "Pako Ramirez",
+      "bpm": 131,
+      "key": "8A",
+      "genre": "Tech House",
+      "duration": 400,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6829223",
+      "title": "Orbital (Original Mix)",
+      "artist": "Lexlay",
+      "bpm": 130,
+      "key": "5A",
+      "genre": "Tech House",
+      "duration": 310,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6780904",
+      "title": "To the Disco (Extended Mix)",
+      "artist": "Sway-B",
+      "bpm": 130,
+      "key": "2A",
+      "genre": "Tech House",
+      "duration": 373,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6829523",
+      "title": "Houze You (Original Mix)",
+      "artist": "Andrew Azara",
+      "bpm": 128,
+      "key": "1B",
+      "genre": "Tech House",
+      "duration": 360,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6829163",
+      "title": "Hype The Funk (Original Mix)",
+      "artist": "Shabi",
+      "bpm": 126,
+      "key": "8B",
+      "genre": "Tech House",
+      "duration": 338,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6830415",
+      "title": "Land of Funk (Extended Mix)",
+      "artist": "Wutru",
+      "bpm": 129,
+      "key": "1A",
+      "genre": "Tech House",
+      "duration": 358,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6763814",
+      "title": "Fish & Chips",
+      "artist": "Tony Romera",
+      "bpm": 130,
+      "key": "7B",
+      "genre": "Tech House",
+      "duration": 339,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6768902",
+      "title": "Too Sexy (Orignal Mix)",
+      "artist": "Bryan Vera, Rafa Aleman",
+      "bpm": 130,
+      "key": "4A",
+      "genre": "Tech House",
+      "duration": 354,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6831585",
+      "title": "Pachanga Pachamama (Original Mix)",
+      "artist": "IPI",
+      "bpm": 126,
+      "key": "6A",
+      "genre": "Tech House",
+      "duration": 566,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6737860",
+      "title": "Time Away",
+      "artist": "Tonni (AR)",
+      "bpm": 130,
+      "key": "9B",
+      "genre": "Tech House",
+      "duration": 327,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6785882",
+      "title": "I Just Want to Dance (Extended)",
+      "artist": "Carol Fávero",
+      "bpm": 133,
+      "key": "11B",
+      "genre": "Tech House",
+      "duration": 245,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6724340",
+      "title": "Oldschool Flow",
+      "artist": "Pandaja",
+      "bpm": 128,
+      "key": "11A",
+      "genre": "Tech House",
+      "duration": 315,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6829534",
+      "title": "Lot Of Love (Original Mix)",
+      "artist": "James View",
+      "bpm": 134,
+      "key": "11A",
+      "genre": "Tech House",
+      "duration": 356,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6831135",
+      "title": "Cash Grab (Extended Mix)",
+      "artist": "BOUNCER",
+      "bpm": 133,
+      "key": "9A",
+      "genre": "Tech House",
+      "duration": 290,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6829625",
+      "title": "Dance In The Dark (Original Mix)",
+      "artist": "Zaren, AMC (CH)",
+      "bpm": 131,
+      "key": "9A",
+      "genre": "Tech House",
+      "duration": 359,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6821997",
+      "title": "Aguacero De Mayo feat. Mathieu Ruz (Extended Mix)",
+      "artist": "Dario Nunez, Nolek, Mathieu Ruz",
+      "bpm": 125,
+      "key": "1A",
+      "genre": "Tech House",
+      "duration": 314,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6823332",
+      "title": "Debt Culture - Nas You (remix)",
+      "artist": "Kristof L, NAS YOU",
+      "bpm": 133,
+      "key": "5A",
+      "genre": "Tech House",
+      "duration": 351,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6843075",
+      "title": "Feel the Kick (Original Mix)",
+      "artist": "Luis Fandiño, Lourene",
+      "bpm": 129,
+      "key": "8B",
+      "genre": "Tech House",
+      "duration": 331,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6849928",
+      "title": "Shake It (Original Mix)",
+      "artist": "Sivert J",
+      "bpm": 130,
+      "key": "8B",
+      "genre": "Tech House",
+      "duration": 295,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6849798",
+      "title": "Beat This UP (Original Mix)",
+      "artist": "Wiiil",
+      "bpm": 128,
+      "key": "2A",
+      "genre": "Tech House",
+      "duration": 303,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6855870",
+      "title": "Revelations (Original Mix)",
+      "artist": "Zedlav",
+      "bpm": 129,
+      "key": "2B",
+      "genre": "Tech House",
+      "duration": 470,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6771874",
+      "title": "Turn Down",
+      "artist": "Jared",
+      "bpm": 133,
+      "key": "4A",
+      "genre": "Tech House",
+      "duration": 361,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6868389",
+      "title": "Move Your Body (Extended Mix)",
+      "artist": "ONYVAA",
+      "bpm": 140,
+      "key": "8A",
+      "genre": "Techno (Peak Time)",
+      "duration": 372,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6826805",
+      "title": "Ton 618",
+      "artist": "Selective Response",
+      "bpm": 146,
+      "key": "4A",
+      "genre": "Techno (Peak Time)",
+      "duration": 341,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6807420",
+      "title": "No Reply (Dianthe Remix)",
+      "artist": "Sandar Sánchez",
+      "bpm": 135,
+      "key": "7B",
+      "genre": "Techno (Peak Time)",
+      "duration": 318,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6776886",
+      "title": "Neroneus (Original Mix)",
+      "artist": "DJ Sodeyama",
+      "bpm": 138,
+      "key": "11A",
+      "genre": "Techno (Peak Time)",
+      "duration": 452,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6867809",
+      "title": "Move Your State (Original Mix)",
+      "artist": "Andrea Macario",
+      "bpm": 140,
+      "key": "9B",
+      "genre": "Techno (Peak Time)",
+      "duration": 332,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6889194",
+      "title": "Danger (Original Mix)",
+      "artist": "PETER PAHN, Sian",
+      "bpm": 144,
+      "key": "11A",
+      "genre": "Techno (Peak Time)",
+      "duration": 296,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6780753",
+      "title": "Acid Attack",
+      "artist": "JEAN B",
+      "bpm": 135,
+      "key": "9B",
+      "genre": "Techno (Peak Time)",
+      "duration": 317,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6835827",
+      "title": "All I Want (Extended)",
+      "artist": "KAS:ST, Enai, Enzo Gauthier",
+      "bpm": 128,
+      "key": "12B",
+      "genre": "Techno (Peak Time)",
+      "duration": 253,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6728183",
+      "title": "Feel the Rush (Extended Mix)",
+      "artist": "DJ Jordan",
+      "bpm": 138,
+      "key": "11B",
+      "genre": "Techno (Peak Time)",
+      "duration": 300,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6770601",
+      "title": "Another Ride",
+      "artist": "D3FAI & Basilone, D3FAI, Basilone",
+      "bpm": 132,
+      "key": "10B",
+      "genre": "Techno (Peak Time)",
+      "duration": 290,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6794087",
+      "title": "SkyDriver (Demon Noise Remix)",
+      "artist": "Norvis",
+      "bpm": 133,
+      "key": "8B",
+      "genre": "Techno (Peak Time)",
+      "duration": 290,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6825968",
+      "title": "Montenegro",
+      "artist": "FL!M",
+      "bpm": 140,
+      "key": "4A",
+      "genre": "Techno (Peak Time)",
+      "duration": 282,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6826256",
+      "title": "SevenTy Nine Acid (Original Mix)",
+      "artist": "DRK (AR)",
+      "bpm": 134,
+      "key": "6A",
+      "genre": "Techno (Peak Time)",
+      "duration": 343,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6769314",
+      "title": "Bass Pumpin",
+      "artist": "PETER PAHN",
+      "bpm": 138,
+      "key": "11A",
+      "genre": "Techno (Peak Time)",
+      "duration": 354,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6787293",
+      "title": "BABYLON (Extended Mix)",
+      "artist": "Kos:mo, A.D.H.S.",
+      "bpm": 136,
+      "key": "9B",
+      "genre": "Techno (Peak Time)",
+      "duration": 361,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6772878",
+      "title": "Follow the Light (Original)",
+      "artist": "Luis M, Lampe",
+      "bpm": 130,
+      "key": "7B",
+      "genre": "Techno (Peak Time)",
+      "duration": 271,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6740868",
+      "title": "I&#x27;m a Rockstar",
+      "artist": "Serioes & Legendaer, Little Duracell",
+      "bpm": 130,
+      "key": "8B",
+      "genre": "Techno (Peak Time)",
+      "duration": 371,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6761325",
+      "title": "Escape",
+      "artist": "Drumcomplex",
+      "bpm": 133,
+      "key": "1A",
+      "genre": "Techno (Peak Time)",
+      "duration": 346,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6779733",
+      "title": "Tension (Nick Grater Remix)",
+      "artist": "PEZSI, Nick Grater",
+      "bpm": 140,
+      "key": "10A",
+      "genre": "Techno (Peak Time)",
+      "duration": 288,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6704008",
+      "title": "Stay Close (Extended Mix)",
+      "artist": "Zafer Atabey",
+      "bpm": 132,
+      "key": "6B",
+      "genre": "Techno (Peak Time)",
+      "duration": 381,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6728344",
+      "title": "Another Dimension (Extended Mix)",
+      "artist": "Black Mode",
+      "bpm": 140,
+      "key": "6B",
+      "genre": "Techno (Peak Time)",
+      "duration": 311,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6801571",
+      "title": "Techno Friends (Original Mix)",
+      "artist": "Gabi Pazzi, Nejoy",
+      "bpm": 138,
+      "key": "9A",
+      "genre": "Techno (Peak Time)",
+      "duration": 296,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6516075",
+      "title": "Evil Masons",
+      "artist": "Rojan",
+      "bpm": 128,
+      "key": "12B",
+      "genre": "Techno (Peak Time)",
+      "duration": 395,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6735674",
+      "title": "Switch Kick (Extended Mix)",
+      "artist": "Eddie Krystal",
+      "bpm": 135,
+      "key": "7B",
+      "genre": "Techno (Peak Time)",
+      "duration": 328,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6806348",
+      "title": "Riding the Conveyor Belt",
+      "artist": "Valerie Ace",
+      "bpm": 138,
+      "key": "8B",
+      "genre": "Techno (Peak Time)",
+      "duration": 342,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6788770",
+      "title": "Tremor (Extended Mix)",
+      "artist": "RDLF",
+      "bpm": 132,
+      "key": "9A",
+      "genre": "Techno (Peak Time)",
+      "duration": 381,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6760052",
+      "title": "Go Crazy",
+      "artist": "Celentano",
+      "bpm": 134,
+      "key": "10B",
+      "genre": "Techno (Peak Time)",
+      "duration": 304,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6749529",
+      "title": "Riot (Norvis Remix)",
+      "artist": "BOBTECH, AlienGray, Norvis",
+      "bpm": 134,
+      "key": "10A",
+      "genre": "Techno (Peak Time)",
+      "duration": 379,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6389570",
+      "title": "Indignation",
+      "artist": "Luke Choi",
+      "bpm": 140,
+      "key": "4A",
+      "genre": "Techno (Peak Time)",
+      "duration": 363,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6743118",
+      "title": "Opposite Points (Original Mix)",
+      "artist": "Pato Pescio",
+      "bpm": 130,
+      "key": "9B",
+      "genre": "Techno (Peak Time)",
+      "duration": 346,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6830532",
+      "title": "Power Back (Original Mix)",
+      "artist": "ADRIANNA",
+      "bpm": 145,
+      "key": "2A",
+      "genre": "Techno (Peak Time)",
+      "duration": 322,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6829658",
+      "title": "LOOSE CONTROL (Original Mix)",
+      "artist": "Tocadisco",
+      "bpm": 130,
+      "key": "11B",
+      "genre": "Techno (Peak Time)",
+      "duration": 316,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6732057",
+      "title": "Batuca (Extended Mix)",
+      "artist": "Thalab",
+      "bpm": 135,
+      "key": "3A",
+      "genre": "Techno (Peak Time)",
+      "duration": 323,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6812056",
+      "title": "Delirium",
+      "artist": "Arhats",
+      "bpm": 136,
+      "key": "1A",
+      "genre": "Techno (Peak Time)",
+      "duration": 312,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6829790",
+      "title": "Off The Ground (Extended Mix)",
+      "artist": "Teocino",
+      "bpm": 150,
+      "key": "1A",
+      "genre": "Techno (Peak Time)",
+      "duration": 217,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6830466",
+      "title": "Techno Realm (Original Mix)",
+      "artist": "Teche, Cellow",
+      "bpm": 136,
+      "key": "8A",
+      "genre": "Techno (Peak Time)",
+      "duration": 360,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6801822",
+      "title": "Holotropic",
+      "artist": "Slug",
+      "bpm": 128,
+      "key": "2A",
+      "genre": "Techno (Peak Time)",
+      "duration": 480,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6822295",
+      "title": "You Know I Listen",
+      "artist": "Ignacio Arfeli",
+      "bpm": 132,
+      "key": "7A",
+      "genre": "Techno (Peak Time)",
+      "duration": 308,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6752811",
+      "title": "Tricolor (Carbon Remix)",
+      "artist": "Rad.Lez",
+      "bpm": 130,
+      "key": "9B",
+      "genre": "Techno (Peak Time)",
+      "duration": 414,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6765532",
+      "title": "The Meteor (Extended Mix)",
+      "artist": "SonixUniverse",
+      "bpm": 136,
+      "key": "7A",
+      "genre": "Techno (Peak Time)",
+      "duration": 319,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6849376",
+      "title": "Protonik (Extended Mix)",
+      "artist": "Demav, Recoded",
+      "bpm": 138,
+      "key": "3A",
+      "genre": "Techno (Peak Time)",
+      "duration": 335,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6749327",
+      "title": "Oh Man",
+      "artist": "HollyHood, BENNER (H)",
+      "bpm": 130,
+      "key": "12A",
+      "genre": "Techno (Peak Time)",
+      "duration": 358,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6741980",
+      "title": "No Sleep (Extended Mix)",
+      "artist": "Rich Coote",
+      "bpm": 140,
+      "key": "12B",
+      "genre": "Techno (Peak Time)",
+      "duration": 331,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6808471",
+      "title": "Visualize (Taberia Remix)",
+      "artist": "Westerby, Taberia",
+      "bpm": 135,
+      "key": "9A",
+      "genre": "Techno (Peak Time)",
+      "duration": 337,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6816365",
+      "title": "Override (GENGHIS Remix)",
+      "artist": "Manta Rey, GENGHIS",
+      "bpm": 135,
+      "key": "9B",
+      "genre": "Techno (Peak Time)",
+      "duration": 291,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6812481",
+      "title": "802",
+      "artist": "Rodri XXX",
+      "bpm": 135,
+      "key": "8A",
+      "genre": "Techno (Peak Time)",
+      "duration": 341,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6786291",
+      "title": "Other Side of the Room",
+      "artist": "Monococ",
+      "bpm": 132,
+      "key": "4B",
+      "genre": "Techno (Peak Time)",
+      "duration": 370,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6849596",
+      "title": "Madeum (Original Mix)",
+      "artist": "ATMØZ",
+      "bpm": 140,
+      "key": "9A",
+      "genre": "Techno (Peak Time)",
+      "duration": 329,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6848484",
+      "title": "Ignite (Kreisel Remix)",
+      "artist": "Gaga, Mateo!",
+      "bpm": 130,
+      "key": "3A",
+      "genre": "Techno (Peak Time)",
+      "duration": 409,
+      "source": "catalog"
+    },
     {
       "id": "vl:6781268",
       "title": "For External Use Only (Original Mix)",
@@ -171,16 +4381,6 @@
       "key": "10A",
       "genre": "Indie Dance / Dark Disco",
       "duration": 354,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:4311458",
-      "title": "Artificial Intelligence (Original Mix)",
-      "artist": "Pancratio",
-      "bpm": 130,
-      "key": "5A",
-      "genre": "Minimal / Deep Tech",
-      "duration": 399,
       "source": "catalog"
     },
     {
@@ -654,26 +4854,6 @@
       "source": "catalog"
     },
     {
-      "id": "vl:6785496",
-      "title": "Moonstone (Okain Remix)",
-      "artist": "Dust Yard",
-      "bpm": 128,
-      "key": "6A",
-      "genre": "Minimal / Deep Tech",
-      "duration": 392,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6797207",
-      "title": "Dub Sistema",
-      "artist": "Donnie Cosmo",
-      "bpm": 131,
-      "key": "6A",
-      "genre": "Tech House",
-      "duration": 405,
-      "source": "catalog"
-    },
-    {
       "id": "vl:6749045",
       "title": "Maybe Next Year Dear (Original Mix)",
       "artist": "SETTI",
@@ -1031,16 +5211,6 @@
       "key": "4A",
       "genre": "Electronica",
       "duration": 250,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6763965",
-      "title": "Conform (Beat Reduction)",
-      "artist": "Havantepe",
-      "bpm": 127,
-      "key": "4A",
-      "genre": "Minimal / Deep Tech",
-      "duration": 433,
       "source": "catalog"
     },
     {
@@ -1724,16 +5894,6 @@
       "source": "catalog"
     },
     {
-      "id": "vl:6627369",
-      "title": "Aggression Instinct (Fantastic Man Remix)",
-      "artist": "Namastrange, Pletnev",
-      "bpm": 128,
-      "key": "6B",
-      "genre": "Tech House",
-      "duration": 396,
-      "source": "catalog"
-    },
-    {
       "id": "vl:6727323",
       "title": "Gotit (Original Mix)",
       "artist": "Barut",
@@ -2384,16 +6544,6 @@
       "source": "catalog"
     },
     {
-      "id": "vl:6440919",
-      "title": "Bumpin&#x27; (Original Mix)",
-      "artist": "Running Hot",
-      "bpm": 128,
-      "key": "3A",
-      "genre": "House",
-      "duration": 438,
-      "source": "catalog"
-    },
-    {
       "id": "vl:6782810",
       "title": "House Muz (Original Mix)",
       "artist": "Mar Monzon",
@@ -2744,16 +6894,6 @@
       "source": "catalog"
     },
     {
-      "id": "vl:6760600",
-      "title": "Girls Are Dancin&#x27; (Extended Mix)",
-      "artist": "Don Diablo",
-      "bpm": 133,
-      "key": "5A",
-      "genre": "House",
-      "duration": 253,
-      "source": "catalog"
-    },
-    {
       "id": "vl:6810221",
       "title": "Power (Original Mix)",
       "artist": "Flashmob",
@@ -3001,16 +7141,6 @@
       "key": "8A",
       "genre": "Indie Tech",
       "duration": 281,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6811567",
-      "title": "Slide (Extended Mix)",
-      "artist": "Jake Bleu",
-      "bpm": 128,
-      "key": "2A",
-      "genre": "Indie Tech",
-      "duration": 324,
       "source": "catalog"
     },
     {
@@ -3741,16 +7871,6 @@
       "key": "12A",
       "genre": "Minimal / Deep Tech",
       "duration": 457,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6745654",
-      "title": "44 Never again (Extended Mix)",
-      "artist": "Fedo",
-      "bpm": 126,
-      "key": "1B",
-      "genre": "Microhouse / Rominimal",
-      "duration": 428,
       "source": "catalog"
     },
     {
@@ -5081,16 +9201,6 @@
       "key": "9B",
       "genre": "House",
       "duration": 398,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6674848",
-      "title": "Come Get Up (Extended Mix)",
-      "artist": "Butch, Santos",
-      "bpm": 126,
-      "key": "8A",
-      "genre": "House",
-      "duration": 467,
       "source": "catalog"
     },
     {
@@ -6941,16 +11051,6 @@
       "key": "2A",
       "genre": "Deep House",
       "duration": 353,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6679319",
-      "title": "Mango Sticky Beats (Extended Mix)",
-      "artist": "Saktu",
-      "bpm": 128,
-      "key": "4A",
-      "genre": "Deep House",
-      "duration": 424,
       "source": "catalog"
     },
     {
@@ -8911,16 +13011,6 @@
       "key": "6A",
       "genre": "Funky / Jackin&#x27; House",
       "duration": 361,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6468491",
-      "title": "Bahia (Original Mix)",
-      "artist": "Nick Curly",
-      "bpm": 128,
-      "key": "7A",
-      "genre": "Deep House",
-      "duration": 422,
       "source": "catalog"
     },
     {
@@ -11841,16 +15931,6 @@
       "key": "9A",
       "genre": "House",
       "duration": 363,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6532453",
-      "title": "Vibration",
-      "artist": "The Trip",
-      "bpm": 130,
-      "key": "3A",
-      "genre": "House",
-      "duration": 373,
       "source": "catalog"
     },
     {
@@ -15214,16 +19294,6 @@
       "source": "catalog"
     },
     {
-      "id": "vl:4311457",
-      "title": "A Never Ending Story (Original Mix)",
-      "artist": "Pancratio",
-      "bpm": 130,
-      "key": "11A",
-      "genre": "Minimal / Deep Tech",
-      "duration": 468,
-      "source": "catalog"
-    },
-    {
       "id": "vl:6469162",
       "title": "The Quest (Original Mix)",
       "artist": "Andrew Azara",
@@ -15931,3681 +20001,6 @@
       "key": "3A",
       "genre": "Tech House",
       "duration": 326,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:5834881",
-      "title": "Away (Original Mix)",
-      "artist": "HATT.D",
-      "bpm": 130,
-      "key": "8B",
-      "genre": "House",
-      "duration": 358,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6183552",
-      "title": "One More Drink In The Chi (Original Mix)",
-      "artist": "Byron the Aquarius",
-      "bpm": 128,
-      "key": "4A",
-      "genre": "Deep House",
-      "duration": 325,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:4894400",
-      "title": "Am I Here (From House To Disco Remix)",
-      "artist": "Manuel Sahagun",
-      "bpm": 123,
-      "key": "11A",
-      "genre": "Deep House",
-      "duration": 378,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6183152",
-      "title": "Bus Seventy Seven (Original Mix)",
-      "artist": "Mick Jerome",
-      "bpm": 128,
-      "key": "10A",
-      "genre": "Deep House",
-      "duration": 362,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6118473",
-      "title": "All Hell Is Breaking Loose (Original Mix)",
-      "artist": "Demuja",
-      "bpm": 126,
-      "key": "2A",
-      "genre": "Deep House",
-      "duration": 277,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6242199",
-      "title": "Sofa (Original Mix)",
-      "artist": "KingCrowney",
-      "bpm": 124,
-      "key": "9A",
-      "genre": "Deep House",
-      "duration": 344,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6563673",
-      "title": "Back to 90 (Original Mix)",
-      "artist": "NiCe7",
-      "bpm": 123,
-      "key": "3A",
-      "genre": "House",
-      "duration": 397,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6541213",
-      "title": "Can&#x27;t Get Enough (Extended Mix)",
-      "artist": "Sebb Junior",
-      "bpm": 128,
-      "key": "5A",
-      "genre": "House",
-      "duration": 351,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6234721",
-      "title": "Vice Versa (Original Mix)",
-      "artist": "Simon Kidzoo",
-      "bpm": 128,
-      "key": "7A",
-      "genre": "House",
-      "duration": 346,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:1649618",
-      "title": "Buffout Trax",
-      "artist": "Framboisier",
-      "bpm": 133,
-      "key": "7A",
-      "genre": "Tech House",
-      "duration": 328,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6590309",
-      "title": "Keep The Party Going",
-      "artist": "GOME & James Juke, GOME, James Juke",
-      "bpm": 125,
-      "key": "5A",
-      "genre": "House",
-      "duration": 319,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6651854",
-      "title": "Lost (Original Mix)",
-      "artist": "Felmann",
-      "bpm": 130,
-      "key": "9A",
-      "genre": "House",
-      "duration": 281,
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29491329",
-      "title": "Whisper To Me",
-      "artist": "Jimi Jules, Modern Tales",
-      "bpm": 125,
-      "key": "6A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29492006",
-      "title": "Come To Life",
-      "artist": "Cassian, AR/CO",
-      "bpm": 130,
-      "key": "10B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:23140771",
-      "title": "Ghost Dance",
-      "artist": "Brunello",
-      "bpm": 125,
-      "key": "5A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29469670",
-      "title": "Here In My Arms (Enjoy The Silence)",
-      "artist": "Armin van Buuren, Silver Panda",
-      "bpm": 132,
-      "key": "5A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30299867",
-      "title": "Keep Up",
-      "artist": "Adam Beyer, Argy, Alok",
-      "bpm": 132,
-      "key": "7A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30114650",
-      "title": "Love Is The Dance",
-      "artist": "Âme, RY X",
-      "bpm": 126,
-      "key": "7A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30279508",
-      "title": "Waiting for You",
-      "artist": "Volkoder, Korolova",
-      "bpm": 128,
-      "key": "9B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29885541",
-      "title": "Other Dimension",
-      "artist": "Volkoder, Anyma (ofc)",
-      "bpm": 128,
-      "key": "9B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29856138",
-      "title": "The 11th Hour",
-      "artist": "Celia Babini, Brunello",
-      "bpm": 125,
-      "key": "6A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29899436",
-      "title": "Closer (Adriatique x GENESI)",
-      "artist": "Adriatique, Emmit Fenn, GENESI (ITA)",
-      "bpm": 128,
-      "key": "9B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:26834198",
-      "title": "Science Fiction",
-      "artist": "Brunello",
-      "bpm": 127,
-      "key": "7A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30217998",
-      "title": "Possibility",
-      "artist": "Juan Brizuela, Rem Siman",
-      "bpm": 127,
-      "key": "12B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30355954",
-      "title": "Murda",
-      "artist": "Argy, 7 SKIES",
-      "bpm": 128,
-      "key": "4B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28989380",
-      "title": "I See U",
-      "artist": "HotLap",
-      "bpm": 122,
-      "key": "7B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29897439",
-      "title": "Sequences",
-      "artist": "John B, Solee, Iorie, Township Rebellion",
-      "bpm": 124,
-      "key": "1B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:19119572",
-      "title": "Move (feat. Malachiii)",
-      "artist": "Adam Port, Keinemusik, Stryv, Malachiii",
-      "bpm": 120,
-      "key": "1A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30133752",
-      "title": "Short Stop",
-      "artist": "Matt Sassari, HNTR",
-      "bpm": 130,
-      "key": "2A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:20327131",
-      "title": "In the Moment",
-      "artist": "RÜFÜS DU SOL",
-      "bpm": 124,
-      "key": "3A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30355966",
-      "title": "No Good",
-      "artist": "Stylo, Anyma (ofc)",
-      "bpm": 130,
-      "key": "5A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:17704236",
-      "title": "The Rapture Pt.III",
-      "artist": "&ME, Black Coffee, Keinemusik",
-      "bpm": 120,
-      "key": "9A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30355953",
-      "title": "Atoma",
-      "artist": "Anyma (ofc)",
-      "bpm": 130,
-      "key": "5B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30355964",
-      "title": "Prophecy",
-      "artist": "Baset, Anyma (ofc), 19:26",
-      "bpm": 130,
-      "key": "7B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29593875",
-      "title": "Dance Baby",
-      "artist": "Liva K, HotLap",
-      "bpm": 123,
-      "key": "5A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29830478",
-      "title": "Barababa",
-      "artist": "Tony Shades, AVÖ (PT), Sauaro, Andrew Aoun",
-      "bpm": 123,
-      "key": "12B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29912503",
-      "title": "Raider on the Storm",
-      "artist": "Solomun, Inez",
-      "bpm": 128,
-      "key": "4B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30208509",
-      "title": "Selekta",
-      "artist": "Tuggawar, Vintage Culture, Kevin Brauer",
-      "bpm": 130,
-      "key": "11B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29841969",
-      "title": "Sing It Back",
-      "artist": "Laherte",
-      "bpm": 128,
-      "key": "2A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:21774346",
-      "title": "Love Parade",
-      "artist": "Da Hool, Cassian, YOTTO",
-      "bpm": 128,
-      "key": "10B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29564734",
-      "title": "Confused",
-      "artist": "Super Flu, Monkey Safari",
-      "bpm": 120,
-      "key": "3A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:19811614",
-      "title": "Yosemite",
-      "artist": "Interplanetary Criminal, Kettama",
-      "bpm": 144,
-      "key": "4B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:18251881",
-      "title": "More Love",
-      "artist": "Moderat, &ME, Rampa, Keinemusik",
-      "bpm": 122,
-      "key": "10A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29593218",
-      "title": "Doin' It All For The Culture",
-      "artist": "LUCH",
-      "bpm": 123,
-      "key": "12B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:9115970",
-      "title": "Pjanoo",
-      "artist": "Eric Prydz",
-      "bpm": 126,
-      "key": "6A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29437027",
-      "title": "Burnin’",
-      "artist": "Mosoo, Samm (BE)",
-      "bpm": 121,
-      "key": "9B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29899437",
-      "title": "Broken Pulse",
-      "artist": "Alex Macondo, Yeke!",
-      "bpm": 123,
-      "key": "7B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29829445",
-      "title": "7 Days",
-      "artist": "Kevin de Vries, Meduza",
-      "bpm": 128,
-      "key": "6B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28929262",
-      "title": "Heart Spin",
-      "artist": "JUNO (DE), Samm (BE)",
-      "bpm": 120,
-      "key": "1B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29560346",
-      "title": "333 (Extended)",
-      "artist": "Super Flu, Peace Control, Eric Reyes",
-      "bpm": 124,
-      "key": "8A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30117314",
-      "title": "Moonlight",
-      "artist": "Eric Luttrell",
-      "bpm": 125,
-      "key": "5B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29981125",
-      "title": "Olahni",
-      "artist": "Robag Wruhme",
-      "bpm": 128,
-      "key": "2B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28855432",
-      "title": "SAME MAN",
-      "artist": "Yulia Niko, Prana Flow, True Motion",
-      "bpm": 124,
-      "key": "4A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29022309",
-      "title": "Take You There",
-      "artist": "ARTBAT, SIX40TWO",
-      "bpm": 127,
-      "key": "8B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:18576026",
-      "title": "Sweet Disposition",
-      "artist": "The Temper Trap",
-      "bpm": 126,
-      "key": "10A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29874263",
-      "title": "Ciento",
-      "artist": "TH;EN",
-      "bpm": 126,
-      "key": "2B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29489847",
-      "title": "Darkest Nights",
-      "artist": "Clemente, Yamil",
-      "bpm": 123,
-      "key": "4A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28540966",
-      "title": "No Rules",
-      "artist": "Notre Dame",
-      "bpm": 124,
-      "key": "4B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30174759",
-      "title": "90s",
-      "artist": "Liva K",
-      "bpm": 123,
-      "key": "2B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29645319",
-      "title": "Window Shake",
-      "artist": "Argy, SOLANCE",
-      "bpm": 129,
-      "key": "5B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30299348",
-      "title": "OH MY!",
-      "artist": "Kryder",
-      "bpm": 128,
-      "key": "3A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29298697",
-      "title": "Attract",
-      "artist": "Ajna (BE), Samm (BE)",
-      "bpm": 123,
-      "key": "7A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30132209",
-      "title": "Surrender",
-      "artist": "Wave Wave",
-      "bpm": 129,
-      "key": "4B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29469669",
-      "title": "Coming Home",
-      "artist": "Adriatique, Rhys from the Sticks",
-      "bpm": 126,
-      "key": "4A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29211628",
-      "title": "Not Exactly",
-      "artist": "deadmau5, Rinzen",
-      "bpm": 128,
-      "key": "7B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29645318",
-      "title": "Assunto",
-      "artist": "Argy, SOLANCE",
-      "bpm": 130,
-      "key": "12B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30339786",
-      "title": "Nana",
-      "artist": "Prophecy, TH;EN",
-      "bpm": 126,
-      "key": "11A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30115093",
-      "title": "Physique",
-      "artist": "Glowal, DREYA V",
-      "bpm": 126,
-      "key": "6A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30235027",
-      "title": "Astrovoice",
-      "artist": "Joezi, KYLER (GR)",
-      "bpm": 124,
-      "key": "9A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:27055012",
-      "title": "Feel So Right",
-      "artist": "KIMONOS, Josh Gigante",
-      "bpm": 124,
-      "key": "11A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30205550",
-      "title": "Taka Taka",
-      "artist": "Rivo, Doriann (IL)",
-      "bpm": 128,
-      "key": "8B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29899949",
-      "title": "Baddies Going Out",
-      "artist": "BYOR",
-      "bpm": 132,
-      "key": "12B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:23894452",
-      "title": "UH HUH",
-      "artist": "LUCH",
-      "bpm": 123,
-      "key": "10B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29869948",
-      "title": "DOLLAAR",
-      "artist": "Kiko, Olivier Giacomotto, Abstraal",
-      "bpm": 129,
-      "key": "4B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28782699",
-      "title": "Annihilation",
-      "artist": "KREAM, Korolova",
-      "bpm": 130,
-      "key": "7A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:27808889",
-      "title": "Recall",
-      "artist": "HotLap",
-      "bpm": 122,
-      "key": "12B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:16785220",
-      "title": "Tell Me Why",
-      "artist": "Supermode",
-      "bpm": 126,
-      "key": "1B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30266745",
-      "title": "WANGA",
-      "artist": "Mosoo, Deco (BE)",
-      "bpm": 120,
-      "key": "1A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30186979",
-      "title": "Pressure",
-      "artist": "ZARO, Gabe",
-      "bpm": 126,
-      "key": "9B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30188414",
-      "title": "I'm Not Like You",
-      "artist": "Olive Oil, MAXI MERAKI",
-      "bpm": 125,
-      "key": "8B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29714788",
-      "title": "Anti Promi Energie",
-      "artist": "Kolsch",
-      "bpm": 129,
-      "key": "2B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29981127",
-      "title": "Fumaxohn",
-      "artist": "Robag Wruhme",
-      "bpm": 127,
-      "key": "1A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:20661162",
-      "title": "At Night",
-      "artist": "Shakedown, Layton Giordani, Anyma (ofc)",
-      "bpm": 127,
-      "key": "7B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:20624382",
-      "title": "Trippy Yeah",
-      "artist": "Black Coffee, Jimi Jules",
-      "bpm": 123,
-      "key": "11B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30049927",
-      "title": "My Only Crime",
-      "artist": "Ali Love, Bedouin, Nandu, Karl Williams",
-      "bpm": 123,
-      "key": "1B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29632114",
-      "title": "Home",
-      "artist": "Marsh",
-      "bpm": 124,
-      "key": "4B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29348883",
-      "title": "Toxic",
-      "artist": "Vintage Culture, DEPARTAMENTO",
-      "bpm": 125,
-      "key": "5A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29704762",
-      "title": "Crossing",
-      "artist": "HotLap",
-      "bpm": 122,
-      "key": "10B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28309632",
-      "title": "1886",
-      "artist": "Kotiēr, Orsay",
-      "bpm": 122,
-      "key": "12B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:21030571",
-      "title": "Every Night",
-      "artist": "Max Styler, Deomid",
-      "bpm": 128,
-      "key": "6A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29451354",
-      "title": "Rock A Lott",
-      "artist": "Frankey & Sandrino",
-      "bpm": 123,
-      "key": "5A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:18136592",
-      "title": "Aria",
-      "artist": "Argy, Omnya (official)",
-      "bpm": 122,
-      "key": "8B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30380052",
-      "title": "The Key",
-      "artist": "Christian Corsi",
-      "bpm": 126,
-      "key": "8B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30076244",
-      "title": "Rude Boy Steppa",
-      "artist": "Colbora, SOLECO, Budai House Clique, Hoffmann(HU)",
-      "bpm": 124,
-      "key": "7A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29983055",
-      "title": "Spirit Bird",
-      "artist": "Joris Voorn, Xavier Rudd",
-      "bpm": 126,
-      "key": "8B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:20529591",
-      "title": "Crazy For It (feat. Vinson)",
-      "artist": "Boys Noize, &ME, Rampa, Adam Port, Keinemusik, Vinson",
-      "bpm": 120,
-      "key": "1A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:19817639",
-      "title": "We Are The People",
-      "artist": "Empire Of The Sun",
-      "bpm": 125,
-      "key": "9A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30282596",
-      "title": "Moment",
-      "artist": "Nandu, Radeckt, Deija",
-      "bpm": 124,
-      "key": "7B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29775211",
-      "title": "The Moment",
-      "artist": "Kiko, Olivier Giacomotto",
-      "bpm": 127,
-      "key": "12B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28440874",
-      "title": "Pa Ca",
-      "artist": "Massano, Silver Panda",
-      "bpm": 128,
-      "key": "1B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:22385378",
-      "title": "You Gonna Want Me (I Know)",
-      "artist": "Tiga, Meduza",
-      "bpm": 128,
-      "key": "6B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:20064632",
-      "title": "Voices In My Head",
-      "artist": "Argy, Anyma (ofc), Son of Son",
-      "bpm": 128,
-      "key": "10B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:17415722",
-      "title": "Turn On The Lights again.. (feat. Future & Fred again..)",
-      "artist": "Future, Swedish House Mafia, Fred again..",
-      "bpm": 126,
-      "key": "11A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30217999",
-      "title": "Don't You Know",
-      "artist": "Alexey Union, Luciano Scalioni",
-      "bpm": 124,
-      "key": "9A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28525970",
-      "title": "Hot Sauce",
-      "artist": "Kapuchon, Miss Monique, GLZ",
-      "bpm": 129,
-      "key": "2B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28310150",
-      "title": "Be The One",
-      "artist": "Adam Port, Keinemusik, SG Lewis",
-      "bpm": 123,
-      "key": "4A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:11649874",
-      "title": "Return to Oz",
-      "artist": "Monolink",
-      "bpm": 124,
-      "key": "7A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30149904",
-      "title": "The Party",
-      "artist": "Jawora",
-      "bpm": 123,
-      "key": "9B",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30205337",
-      "title": "Everlight",
-      "artist": "Nils Hoffmann",
-      "bpm": 126,
-      "key": "11A",
-      "genre": "Melodic House & Techno",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29700311",
-      "title": "Liquid Hook",
-      "artist": "Liquid Soul, Victor Ruiz, Captain Hook",
-      "bpm": 135,
-      "key": "10B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29704299",
-      "title": "Don't Mess With Us",
-      "artist": "Victor Ruiz, Kaufmann (DE)",
-      "bpm": 130,
-      "key": "12B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29707476",
-      "title": "Y",
-      "artist": "Oliver Huntemann, Victor Ruiz",
-      "bpm": 130,
-      "key": "9B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29738440",
-      "title": "Blow Out",
-      "artist": "Phoenix Movement, Bora Project",
-      "bpm": 132,
-      "key": "6B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30128736",
-      "title": "Go Go Go",
-      "artist": "Marie Vaunt, Space 92",
-      "bpm": 145,
-      "key": "4B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29822180",
-      "title": "The Reason",
-      "artist": "HNGT",
-      "bpm": 134,
-      "key": "9B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29376482",
-      "title": "No Mercy",
-      "artist": "Armin van Buuren, Adam Beyer",
-      "bpm": 135,
-      "key": "5A",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29475205",
-      "title": "K.O.",
-      "artist": "Oliver Huntemann, Kaufmann (DE)",
-      "bpm": 130,
-      "key": "2B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29853518",
-      "title": "Solar Gravity",
-      "artist": "JOJ (IT)",
-      "bpm": 138,
-      "key": "7A",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30181002",
-      "title": "Dirty Bass",
-      "artist": "Nico Banfi",
-      "bpm": 132,
-      "key": "3B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30370119",
-      "title": "Addicted",
-      "artist": "YellowHeads, ADRIANNA",
-      "bpm": 135,
-      "key": "1A",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30201581",
-      "title": "Anairod",
-      "artist": "Sisko Electrofanatik, Alex Micca",
-      "bpm": 140,
-      "key": "4B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29757409",
-      "title": "Dancing",
-      "artist": "19:26, Bittermind",
-      "bpm": 130,
-      "key": "9B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29705143",
-      "title": "Vibrancy",
-      "artist": "UMEK",
-      "bpm": 132,
-      "key": "7B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29439194",
-      "title": "Proton",
-      "artist": "Alignment, Space 92",
-      "bpm": 150,
-      "key": "2B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30282602",
-      "title": "Mescaline",
-      "artist": "1200 Micrograms",
-      "bpm": 132,
-      "key": "12B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29914472",
-      "title": "Radar",
-      "artist": "Mattia Saviolo",
-      "bpm": 134,
-      "key": "11B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30075039",
-      "title": "Amplifier",
-      "artist": "Chris Veron, AXXX7en",
-      "bpm": 132,
-      "key": "8B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30078262",
-      "title": "Keep It Going",
-      "artist": "Zafer Atabey",
-      "bpm": 132,
-      "key": "9B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:24126659",
-      "title": "Labyrinth",
-      "artist": "Township Rebellion, Fab Massimo",
-      "bpm": 132,
-      "key": "11B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30310551",
-      "title": "In This World",
-      "artist": "Moby",
-      "bpm": 125,
-      "key": "1A",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30149858",
-      "title": "Inside Me",
-      "artist": "Montenegro",
-      "bpm": 132,
-      "key": "8B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29828650",
-      "title": "Nightcrawler",
-      "artist": "Raden (UK)",
-      "bpm": 136,
-      "key": "7A",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29904474",
-      "title": "Mantra",
-      "artist": "EVNTHZN",
-      "bpm": 144,
-      "key": "2A",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30355956",
-      "title": "Dancin",
-      "artist": "Jast",
-      "bpm": 131,
-      "key": "9B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29757412",
-      "title": "Blade",
-      "artist": "KENZ (US)",
-      "bpm": 132,
-      "key": "1A",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:26892190",
-      "title": "Coming In Heavy",
-      "artist": "Pan-Pot, Eli Brown",
-      "bpm": 138,
-      "key": "7B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29855553",
-      "title": "Caterpillar",
-      "artist": "Akari System",
-      "bpm": 132,
-      "key": "2B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29647007",
-      "title": "The Realm",
-      "artist": "Layton Giordani, KASIA (ofc)",
-      "bpm": 130,
-      "key": "10B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29315569",
-      "title": "Panic",
-      "artist": "Thomas Schumacher, A.D.H.S.",
-      "bpm": 135,
-      "key": "7B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29283652",
-      "title": "Your Mind on Acid",
-      "artist": "Bart Skils, Deniz Koyu",
-      "bpm": 133,
-      "key": "6A",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28186425",
-      "title": "Reflex",
-      "artist": "Tao Andra",
-      "bpm": 135,
-      "key": "8B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:27911150",
-      "title": "Amor (feat. CERES)",
-      "artist": "CERES, Charlotte de Witte",
-      "bpm": 140,
-      "key": "7B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:20502223",
-      "title": "Mother",
-      "artist": "Kaufmann (DE)",
-      "bpm": 130,
-      "key": "6B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29084167",
-      "title": "come closer",
-      "artist": "Amelie Lens",
-      "bpm": 143,
-      "key": "3B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30128756",
-      "title": "The 1st",
-      "artist": "X-Dream, Ariel Electron",
-      "bpm": 138,
-      "key": "8B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30189242",
-      "title": "LAN Party",
-      "artist": "Konfusia",
-      "bpm": 130,
-      "key": "7B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:24534456",
-      "title": "For the Music",
-      "artist": "Bart Skils, Weska",
-      "bpm": 130,
-      "key": "11A",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30075038",
-      "title": "Brainchild",
-      "artist": "Nostrum, Mike Mooie",
-      "bpm": 142,
-      "key": "11B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29639704",
-      "title": "No Time To Talk",
-      "artist": "Mark Reeve",
-      "bpm": 132,
-      "key": "7B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30231689",
-      "title": "Neural Concentration",
-      "artist": "Svonco",
-      "bpm": 132,
-      "key": "10B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29615831",
-      "title": "Tropical Melons",
-      "artist": "2000 And One",
-      "bpm": 130,
-      "key": "11B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29083338",
-      "title": "Fluppe",
-      "artist": "Kaufmann (DE)",
-      "bpm": 130,
-      "key": "2B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:20777709",
-      "title": "Broncho's Sandman",
-      "artist": "Kaufmann (DE)",
-      "bpm": 130,
-      "key": "10B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29664983",
-      "title": "Overdose",
-      "artist": "Eddy D'Amato",
-      "bpm": 136,
-      "key": "9B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29084169",
-      "title": "the energy is us",
-      "artist": "Amelie Lens",
-      "bpm": 96,
-      "key": "11A",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28873036",
-      "title": "Transcend",
-      "artist": "Tao Andra",
-      "bpm": 138,
-      "key": "4B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:26848003",
-      "title": "Dimension",
-      "artist": "Space 92",
-      "bpm": 137,
-      "key": "4B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30009966",
-      "title": "Dance4Life",
-      "artist": "Jay Lumen",
-      "bpm": 92,
-      "key": "7B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28628609",
-      "title": "Dark Place",
-      "artist": "Adam King (HU)",
-      "bpm": 134,
-      "key": "1B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29906538",
-      "title": "Ich will tanzen",
-      "artist": "Patrick Scuro, Alex Xandra",
-      "bpm": 150,
-      "key": "9B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30048205",
-      "title": "New Generation",
-      "artist": "Victor Ruiz, Alex Stein",
-      "bpm": 128,
-      "key": "7B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:16106728",
-      "title": "Believe",
-      "artist": "Eli Brown",
-      "bpm": 132,
-      "key": "6B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30181003",
-      "title": "Tribal",
-      "artist": "Nico Banfi",
-      "bpm": 131,
-      "key": "8B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:22309665",
-      "title": "Eyes On Me",
-      "artist": "Nicole Moudaber, Space 92",
-      "bpm": 137,
-      "key": "9B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30339679",
-      "title": "My Favorite Bassline",
-      "artist": "Nick Acid",
-      "bpm": 150,
-      "key": "9B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29914079",
-      "title": "Embrace",
-      "artist": "METODI, Martin Kinrus, Franco Smith",
-      "bpm": 134,
-      "key": "10B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28766716",
-      "title": "Love Within",
-      "artist": "Adam Beyer, Mark Reeve",
-      "bpm": 134,
-      "key": "3A",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:24517220",
-      "title": "Scorpio",
-      "artist": "Victor Ruiz",
-      "bpm": 134,
-      "key": "9B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:21312385",
-      "title": "Shook Ones, Pt. III",
-      "artist": "HNTR",
-      "bpm": 132,
-      "key": "6B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:19593871",
-      "title": "Blade",
-      "artist": "D'Angello & Francis",
-      "bpm": 150,
-      "key": "9B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29662861",
-      "title": "Rewind",
-      "artist": "Endica",
-      "bpm": 144,
-      "key": "11B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29183264",
-      "title": "Time To Be Free",
-      "artist": "Pan-Pot, Gray Cosmo",
-      "bpm": 135,
-      "key": "10B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:22708005",
-      "title": "Your Mind",
-      "artist": "Adam Beyer, Bart Skils, HNTR",
-      "bpm": 132,
-      "key": "1B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:19424689",
-      "title": "Rave",
-      "artist": "Sam Paganini",
-      "bpm": 125,
-      "key": "6B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29084160",
-      "title": "the only one",
-      "artist": "Amelie Lens",
-      "bpm": 148,
-      "key": "7B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29360833",
-      "title": "Step into the Unknown",
-      "artist": "Innervoix",
-      "bpm": 136,
-      "key": "10B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29097099",
-      "title": "Move Your Body",
-      "artist": "Veerus, Mattia Saviolo",
-      "bpm": 134,
-      "key": "9B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:22435804",
-      "title": "Voicemail",
-      "artist": "KUKO",
-      "bpm": 112,
-      "key": "3A",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30242978",
-      "title": "It's Show Time",
-      "artist": "Candela Nuzzolese",
-      "bpm": 140,
-      "key": "9B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29023608",
-      "title": "La Vida Loca",
-      "artist": "Karla Blum",
-      "bpm": 138,
-      "key": "2B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29826930",
-      "title": "Get Out",
-      "artist": "Jay Lumen",
-      "bpm": 138,
-      "key": "4A",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29663212",
-      "title": "Cognitive Flow",
-      "artist": "Phoenix Movement",
-      "bpm": 134,
-      "key": "4B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28309532",
-      "title": "That Acid",
-      "artist": "Marie Vaunt",
-      "bpm": 155,
-      "key": "4B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:906447",
-      "title": "On Off",
-      "artist": "CIREZ D",
-      "bpm": 128,
-      "key": "12B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29912923",
-      "title": "Watch Your Pulse",
-      "artist": "sin:port, Maurice Mino",
-      "bpm": 132,
-      "key": "5B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29833505",
-      "title": "Reboot.exe",
-      "artist": "YellowHeads",
-      "bpm": 138,
-      "key": "4B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29888308",
-      "title": "Master At Work",
-      "artist": "Golpe, Pupa Nas T, Denise Belfon",
-      "bpm": 153,
-      "key": "12A",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:20625406",
-      "title": "Faded (Blacklizt Version)",
-      "artist": "ZHU, HNTR",
-      "bpm": 132,
-      "key": "7A",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30129254",
-      "title": "Louder & Dirtier",
-      "artist": "The Electronic Advance, DJ Nasty Deluxe",
-      "bpm": 136,
-      "key": "12B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30003599",
-      "title": "Feel The Beat",
-      "artist": "Cris Way, Virtual Velocity",
-      "bpm": 138,
-      "key": "9B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29849723",
-      "title": "Single Beat",
-      "artist": "Lluis Ribalta",
-      "bpm": 138,
-      "key": "7B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29877195",
-      "title": "Soulshift",
-      "artist": "NoNameLeft",
-      "bpm": 132,
-      "key": "10B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29377039",
-      "title": "Freaks",
-      "artist": "LUSU",
-      "bpm": 136,
-      "key": "7B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28936828",
-      "title": "The Pull",
-      "artist": "Alex Stein",
-      "bpm": 130,
-      "key": "7B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:7599710",
-      "title": "Just For One Day",
-      "artist": "Paride Saraceni",
-      "bpm": 125,
-      "key": "6A",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30145344",
-      "title": "Sushi",
-      "artist": "iLee",
-      "bpm": 130,
-      "key": "12B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29901447",
-      "title": "Feel My Bass",
-      "artist": "Sisko Electrofanatik, Katerino",
-      "bpm": 135,
-      "key": "5A",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:20161298",
-      "title": "YKSI",
-      "artist": "Bart Skils, Heerhorst",
-      "bpm": 134,
-      "key": "7B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30170297",
-      "title": "Looking for You",
-      "artist": "Basilone",
-      "bpm": 134,
-      "key": "7B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29487537",
-      "title": "600 Degrees",
-      "artist": "HNTR, DeLorean Black",
-      "bpm": 132,
-      "key": "3B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29315570",
-      "title": "Achilles",
-      "artist": "Thomas Schumacher, A.D.H.S.",
-      "bpm": 136,
-      "key": "7B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:19974943",
-      "title": "One Mind",
-      "artist": "Charlotte de Witte, Amelie Lens",
-      "bpm": 140,
-      "key": "12B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:16556184",
-      "title": "Up Down Jumper",
-      "artist": "Boris Brejcha",
-      "bpm": 125,
-      "key": "10B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30339680",
-      "title": "Pulverträume",
-      "artist": "Nick Acid",
-      "bpm": 155,
-      "key": "7B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29509175",
-      "title": "Gwar Is Not The Answer",
-      "artist": "Acid Pauli",
-      "bpm": 128,
-      "key": "10B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29084158",
-      "title": "our frequency",
-      "artist": "Amelie Lens",
-      "bpm": 143,
-      "key": "4B",
-      "genre": "Techno (Peak Time / Driving)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29375194",
-      "title": "Dārin",
-      "artist": "Phil Berg",
-      "bpm": 142,
-      "key": "1A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28519881",
-      "title": "Crusher Wheels",
-      "artist": "Disguised",
-      "bpm": 142,
-      "key": "6A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29375195",
-      "title": "Tempest",
-      "artist": "Phil Berg",
-      "bpm": 140,
-      "key": "10B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30060932",
-      "title": "Connection",
-      "artist": "Yanamaste, Alaricø",
-      "bpm": 147,
-      "key": "8A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29032221",
-      "title": "Pull the Trigger",
-      "artist": "Klaps (BE)",
-      "bpm": 148,
-      "key": "6A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:21836584",
-      "title": "Norōbeki",
-      "artist": "CVNSUMED",
-      "bpm": 143,
-      "key": "8A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29375197",
-      "title": "Mephisto",
-      "artist": "Phil Berg",
-      "bpm": 142,
-      "key": "3A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29375196",
-      "title": "Tanoo",
-      "artist": "Phil Berg",
-      "bpm": 142,
-      "key": "2B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29874003",
-      "title": "Conjectura",
-      "artist": "DJ Dextro",
-      "bpm": 138,
-      "key": "2B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:20068427",
-      "title": "Evil",
-      "artist": "Yanamaste",
-      "bpm": 145,
-      "key": "1B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29837098",
-      "title": "ISO-1",
-      "artist": "ISOSCELE",
-      "bpm": 135,
-      "key": "10A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29668567",
-      "title": "Dew at Night",
-      "artist": "Flug",
-      "bpm": 139,
-      "key": "2A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28519880",
-      "title": "Nightrun",
-      "artist": "Disguised",
-      "bpm": 142,
-      "key": "10A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29497670",
-      "title": "Bodies Out",
-      "artist": "Sons Of Hidden",
-      "bpm": 144,
-      "key": "9A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29768953",
-      "title": "The Roller",
-      "artist": "Ben Sims, Truncate, ASSAILANTS",
-      "bpm": 131,
-      "key": "6A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30265843",
-      "title": "Recentering",
-      "artist": "Kwartz, Temudo",
-      "bpm": 139,
-      "key": "9B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28740157",
-      "title": "Dobermann",
-      "artist": "Klint",
-      "bpm": 140,
-      "key": "11A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29874002",
-      "title": "Sempre os Mesmos",
-      "artist": "DJ Dextro",
-      "bpm": 140,
-      "key": "6B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30060913",
-      "title": "Dynamic",
-      "artist": "Rene Wise",
-      "bpm": 135,
-      "key": "8B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:19996211",
-      "title": "Iruka",
-      "artist": "Alarico",
-      "bpm": 141,
-      "key": "10A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28899146",
-      "title": "Obsidian Code",
-      "artist": "Hollen",
-      "bpm": 143,
-      "key": "6A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29294375",
-      "title": "The Dive",
-      "artist": "SERA J",
-      "bpm": 145,
-      "key": "5B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28740790",
-      "title": "Planets and Stars",
-      "artist": "DJ Dextro",
-      "bpm": 92,
-      "key": "7A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:24231509",
-      "title": "Lunfardo",
-      "artist": "Ignez",
-      "bpm": 140,
-      "key": "4A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:23371256",
-      "title": "XTRA LOOP",
-      "artist": "BCCO, future.666",
-      "bpm": 144,
-      "key": "11A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:20767022",
-      "title": "L Foot R Foot",
-      "artist": "Klaps (BE)",
-      "bpm": 142,
-      "key": "6A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29837100",
-      "title": "ISO-3",
-      "artist": "ISOSCELE",
-      "bpm": 140,
-      "key": "7B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29874005",
-      "title": "Os Vendidos",
-      "artist": "DJ Dextro",
-      "bpm": 140,
-      "key": "2A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:22403910",
-      "title": "Sappho",
-      "artist": "Phil Berg",
-      "bpm": 141,
-      "key": "3B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:4043392",
-      "title": "The Bells",
-      "artist": "Jeff Mills",
-      "bpm": 138,
-      "key": "8A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29837099",
-      "title": "ISO-2",
-      "artist": "ISOSCELE",
-      "bpm": 138,
-      "key": "4B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30019054",
-      "title": "Blind Grain",
-      "artist": "Lee Van Cliff",
-      "bpm": 140,
-      "key": "4A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29768955",
-      "title": "Fracture 2",
-      "artist": "Ben Sims, Truncate, ASSAILANTS",
-      "bpm": 136,
-      "key": "2A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:20814290",
-      "title": "Indigo",
-      "artist": "Disguised",
-      "bpm": 146,
-      "key": "4B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30202780",
-      "title": "Only Up",
-      "artist": "Ignez",
-      "bpm": 122,
-      "key": "8A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30004397",
-      "title": "Get the funk",
-      "artist": "Melvin Spix",
-      "bpm": 138,
-      "key": "4A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30247939",
-      "title": "Pressure Point",
-      "artist": "Drunken Kong",
-      "bpm": 140,
-      "key": "7B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29497673",
-      "title": "They've Always Been Here",
-      "artist": "No Valentia",
-      "bpm": 142,
-      "key": "6A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29375198",
-      "title": "Destiny Bond",
-      "artist": "Phil Berg",
-      "bpm": 137,
-      "key": "1A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:20501498",
-      "title": "Sexiness",
-      "artist": "Mac Declos",
-      "bpm": 144,
-      "key": "4B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30202644",
-      "title": "Night Sentinel",
-      "artist": "Sciahri",
-      "bpm": 140,
-      "key": "11B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29849666",
-      "title": "Void Walker",
-      "artist": "UMEK",
-      "bpm": 140,
-      "key": "2B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29420513",
-      "title": "Gobble",
-      "artist": "Axel Karakasis",
-      "bpm": 138,
-      "key": "7A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:20312776",
-      "title": "Dissolve to Evolve",
-      "artist": "Kuss, Sicion",
-      "bpm": 140,
-      "key": "8A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30265846",
-      "title": "Seeking",
-      "artist": "Red Rooms",
-      "bpm": 108,
-      "key": "4B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30017894",
-      "title": "Assault",
-      "artist": "Zimer",
-      "bpm": 142,
-      "key": "12A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29674206",
-      "title": "Rainy",
-      "artist": "Kuss",
-      "bpm": 142,
-      "key": "6A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28519884",
-      "title": "All You Find feat. FANK",
-      "artist": "FANK, Disguised",
-      "bpm": 142,
-      "key": "3B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29497678",
-      "title": "Lumen",
-      "artist": "FUNKHAUS",
-      "bpm": 141,
-      "key": "2A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:24245030",
-      "title": "Lift Me Up",
-      "artist": "Toobris",
-      "bpm": 141,
-      "key": "8A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:23108906",
-      "title": "Similar Minds",
-      "artist": "SERA J",
-      "bpm": 145,
-      "key": "2A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:22454395",
-      "title": "Machina",
-      "artist": "Cirkle",
-      "bpm": 140,
-      "key": "5B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:21581725",
-      "title": "Bass Track",
-      "artist": "Yanamaste",
-      "bpm": 145,
-      "key": "10B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30202642",
-      "title": "Moonwake",
-      "artist": "Sciahri",
-      "bpm": 140,
-      "key": "11B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29704438",
-      "title": "Havoc",
-      "artist": "Lars Huismann",
-      "bpm": 145,
-      "key": "8B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30355759",
-      "title": "Rawdog",
-      "artist": "Gary Beck",
-      "bpm": 140,
-      "key": "10A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29874007",
-      "title": "Age of Aquarius",
-      "artist": "DJ Dextro",
-      "bpm": 140,
-      "key": "6A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29497675",
-      "title": "The H Inside Me",
-      "artist": "DJ Dextro",
-      "bpm": 140,
-      "key": "11B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29576631",
-      "title": "Coaster",
-      "artist": "Surgeon",
-      "bpm": 138,
-      "key": "4A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29434382",
-      "title": "Shiganshina",
-      "artist": "Idu Berg",
-      "bpm": 135,
-      "key": "3B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29375199",
-      "title": "Seiko",
-      "artist": "Phil Berg",
-      "bpm": 139,
-      "key": "12A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29216641",
-      "title": "Ultrasound",
-      "artist": "The Southern",
-      "bpm": 143,
-      "key": "8A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28808569",
-      "title": "Undersense",
-      "artist": "Axel Karakasis",
-      "bpm": 143,
-      "key": "8A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28519885",
-      "title": "Silent Pulse",
-      "artist": "Disguised",
-      "bpm": 142,
-      "key": "7A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28519878",
-      "title": "Where Thoughts End feat. FANK",
-      "artist": "FANK, Disguised",
-      "bpm": 161,
-      "key": "4A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30265845",
-      "title": "Halftime",
-      "artist": "Pierce",
-      "bpm": 137,
-      "key": "12A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29731490",
-      "title": "Space Brutalism",
-      "artist": "Kaan Pirecioglu",
-      "bpm": 135,
-      "key": "12A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29469652",
-      "title": "Quadro",
-      "artist": "NØRBAK",
-      "bpm": 138,
-      "key": "12A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:17906507",
-      "title": "Dopamine Rush",
-      "artist": "Chlär",
-      "bpm": 144,
-      "key": "2B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30202646",
-      "title": "Too Much Time",
-      "artist": "Sciahri",
-      "bpm": 140,
-      "key": "8A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30134530",
-      "title": "Falloff",
-      "artist": "Axel Karakasis",
-      "bpm": 94,
-      "key": "5A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29981126",
-      "title": "Ifthah",
-      "artist": "Robag Wruhme",
-      "bpm": 132,
-      "key": "2B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29768956",
-      "title": "Effort 12",
-      "artist": "Ben Sims, Truncate, ASSAILANTS",
-      "bpm": 138,
-      "key": "8B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29420511",
-      "title": "Absent Form",
-      "artist": "Axel Karakasis",
-      "bpm": 141,
-      "key": "7A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29530316",
-      "title": "Solace",
-      "artist": "Alarico",
-      "bpm": 147,
-      "key": "6A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28519886",
-      "title": "Sceptre Rd",
-      "artist": "Disguised",
-      "bpm": 143,
-      "key": "9B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30265844",
-      "title": "Parallel Shift",
-      "artist": "Uvall",
-      "bpm": 138,
-      "key": "11A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30202782",
-      "title": "Frost Kiss",
-      "artist": "Ignez",
-      "bpm": 118,
-      "key": "5A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30283819",
-      "title": "Serotonin",
-      "artist": "FJAAK",
-      "bpm": 139,
-      "key": "11A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29701431",
-      "title": "Silver Sally",
-      "artist": "Lobster, Vault Records",
-      "bpm": 142,
-      "key": "11A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29294377",
-      "title": "Your Echo",
-      "artist": "SERA J",
-      "bpm": 145,
-      "key": "12A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28622842",
-      "title": "Higher Things",
-      "artist": "Chris Liebing",
-      "bpm": 137,
-      "key": "9A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28912840",
-      "title": "SWIPE THE FUNK",
-      "artist": "Dj Mad Dog, Vieze Asbak",
-      "bpm": 160,
-      "key": "4A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28341686",
-      "title": "KOBOLD",
-      "artist": "Len Faki",
-      "bpm": 139,
-      "key": "4B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28281047",
-      "title": "Ephemera",
-      "artist": "Regent",
-      "bpm": 142,
-      "key": "1B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:27811089",
-      "title": "Iso",
-      "artist": "Phil Berg",
-      "bpm": 142,
-      "key": "10B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:23697159",
-      "title": "Beneath the Surface",
-      "artist": "Lewis Fautzi",
-      "bpm": 138,
-      "key": "1A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:23277696",
-      "title": "Kinesis",
-      "artist": "Regent",
-      "bpm": 142,
-      "key": "1B",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:23371250",
-      "title": "Horse Power",
-      "artist": "Klaps (BE), BCCO",
-      "bpm": 146,
-      "key": "11A",
-      "genre": "Techno (Raw / Deep / Hypnotic)",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30091337",
-      "title": "MYSTERY OF RAW",
-      "artist": "Wu-Tang Clan, Michael Bibi, Kettama",
-      "bpm": 130,
-      "key": "4B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29486878",
-      "title": "Beat Goes On",
-      "artist": "Rafael, Adam Ten",
-      "bpm": 124,
-      "key": "11B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29945526",
-      "title": "Reason Why",
-      "artist": "Sapian",
-      "bpm": 130,
-      "key": "9A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30301767",
-      "title": "Friction",
-      "artist": "Riordan, Locky",
-      "bpm": 132,
-      "key": "7A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29762427",
-      "title": "Body Shake",
-      "artist": "Max Styler",
-      "bpm": 128,
-      "key": "12B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30191476",
-      "title": "4Get The Girl",
-      "artist": "Route 94, Samm (BE)",
-      "bpm": 122,
-      "key": "11A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30203824",
-      "title": "Bring That Beat Back",
-      "artist": "AMMIL",
-      "bpm": 130,
-      "key": "2A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29451984",
-      "title": "Never Leave U",
-      "artist": "Sonny Kane",
-      "bpm": 128,
-      "key": "10A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29386531",
-      "title": "Stay Sexy",
-      "artist": "Mili, HUGEL, LaBritney",
-      "bpm": 124,
-      "key": "3B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28628634",
-      "title": "La La Land",
-      "artist": "Green Velvet, Meduza, GENESI (ITA), ESSENTIA (IT)",
-      "bpm": 128,
-      "key": "11B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29158075",
-      "title": "wtf",
-      "artist": "Roland Clark, DvirNuns, Broken Hill",
-      "bpm": 127,
-      "key": "7A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28703046",
-      "title": "I Never Knew",
-      "artist": "Adam Ten",
-      "bpm": 125,
-      "key": "7A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29876958",
-      "title": "Upside Down",
-      "artist": "BELLEKOM, Ennio (NL)",
-      "bpm": 130,
-      "key": "6A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29166273",
-      "title": "Can I Ride",
-      "artist": "95 South, SIDEPIECE",
-      "bpm": 132,
-      "key": "2B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30175607",
-      "title": "Late Night Baddies",
-      "artist": "MALARKEY, Gaskin, Tom Did It",
-      "bpm": 132,
-      "key": "12A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:20311844",
-      "title": "Don't Stop",
-      "artist": "Prospa",
-      "bpm": 128,
-      "key": "2A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:23308330",
-      "title": "neck",
-      "artist": "Mau P",
-      "bpm": 129,
-      "key": "10A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29673974",
-      "title": "Too Close",
-      "artist": "Dario, KamJam",
-      "bpm": 127,
-      "key": "12B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29144055",
-      "title": "Take Our Time",
-      "artist": "Chico Rose (NL)",
-      "bpm": 129,
-      "key": "4A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28678498",
-      "title": "Baby",
-      "artist": "Prospa, Murda Beatz",
-      "bpm": 130,
-      "key": "10A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:27913852",
-      "title": "Watching Me",
-      "artist": "Miro (AR)",
-      "bpm": 130,
-      "key": "11B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:26895695",
-      "title": "How Does It Feel",
-      "artist": "Fezzo, Dubdogz, Zaark",
-      "bpm": 130,
-      "key": "7A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30201786",
-      "title": "Swagon",
-      "artist": "Detlef, Ossey James",
-      "bpm": 130,
-      "key": "12B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:12635556",
-      "title": "Move Your Body",
-      "artist": "Marshall Jefferson, Solardo",
-      "bpm": 125,
-      "key": "9A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:7521298",
-      "title": "Innerbloom",
-      "artist": "RÜFÜS DU SOL",
-      "bpm": 106,
-      "key": "6B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30231526",
-      "title": "THE MOB",
-      "artist": "IDEMI",
-      "bpm": 130,
-      "key": "8A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30341958",
-      "title": "Coco Loco",
-      "artist": "Gama, Bautista (MX)",
-      "bpm": 128,
-      "key": "9B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:24021527",
-      "title": "In This Bih'",
-      "artist": "Chris Lorenzo, Kah-lo",
-      "bpm": 130,
-      "key": "2B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29347760",
-      "title": "Cardio",
-      "artist": "Viot",
-      "bpm": 128,
-      "key": "6A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:26839328",
-      "title": "So Hot!",
-      "artist": "Jake Bleu, Edris Omar",
-      "bpm": 128,
-      "key": "10A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29456738",
-      "title": "You Make Me Fall In Love",
-      "artist": "Ajna (BE), abrahamblue",
-      "bpm": 122,
-      "key": "11A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29850091",
-      "title": "Landslide",
-      "artist": "Jamback",
-      "bpm": 132,
-      "key": "7B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29658937",
-      "title": "LADIES & GENTLEMEN",
-      "artist": "KinAhau, WIFE MATERIAL",
-      "bpm": 130,
-      "key": "12B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29313202",
-      "title": "Slinging Dope",
-      "artist": "After Midnight, Matroda, San Pacho",
-      "bpm": 132,
-      "key": "2A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:23161337",
-      "title": "XTC",
-      "artist": "Cloonee, Jocelyn Enriquez",
-      "bpm": 130,
-      "key": "10A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:20505201",
-      "title": "Like I Like It",
-      "artist": "Mau P",
-      "bpm": 128,
-      "key": "4B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29854390",
-      "title": "Do Da Doo",
-      "artist": "Robotman, Richie Hawtin, Marshall Jefferson",
-      "bpm": 131,
-      "key": "9B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30110566",
-      "title": "C-Line Woman",
-      "artist": "DJ Dan, Taurus (US)",
-      "bpm": 126,
-      "key": "1A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:20085129",
-      "title": "The Less I Know The Better",
-      "artist": "Mau P",
-      "bpm": 128,
-      "key": "12B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:19427271",
-      "title": "It Feels So Good",
-      "artist": "Sonique, Matt Sassari, HUGEL",
-      "bpm": 128,
-      "key": "4A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:20564331",
-      "title": "Verano En NY",
-      "artist": "Toman",
-      "bpm": 126,
-      "key": "9B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29964353",
-      "title": "Ride",
-      "artist": "Karen Harding, GUDFELLA, Yamagucci",
-      "bpm": 126,
-      "key": "6B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29895732",
-      "title": "Get Messy",
-      "artist": "Mishell, Toni B",
-      "bpm": 127,
-      "key": "7A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:23451235",
-      "title": "Out of My Mind",
-      "artist": "Joshwa",
-      "bpm": 132,
-      "key": "11B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29983905",
-      "title": "Bombreaker",
-      "artist": "Foynez",
-      "bpm": 130,
-      "key": "9B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30235179",
-      "title": "Voodoo Time",
-      "artist": "KADI (IL), Yonadav",
-      "bpm": 126,
-      "key": "2B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30082427",
-      "title": "Brickell",
-      "artist": "ZARO, Kashovski",
-      "bpm": 126,
-      "key": "10B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28792028",
-      "title": "Oldskool Flavor",
-      "artist": "Max Styler, Greggio",
-      "bpm": 129,
-      "key": "6B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29625582",
-      "title": "Energy",
-      "artist": "Mishell, Vinter (BR)",
-      "bpm": 128,
-      "key": "10A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28923874",
-      "title": "Profill",
-      "artist": "Bonafique, Yuvèe",
-      "bpm": 125,
-      "key": "5A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28873471",
-      "title": "Party Over Here (feat. Detroit's Filthiest)",
-      "artist": "Detroit's Filthiest, Jamie Fielding",
-      "bpm": 130,
-      "key": "6A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:24290878",
-      "title": "Morning Coffee",
-      "artist": "Jitwam, GUDFELLA",
-      "bpm": 128,
-      "key": "5A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:10766349",
-      "title": "Losing It",
-      "artist": "FISHER (OZ)",
-      "bpm": 125,
-      "key": "9B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29576842",
-      "title": "Reckonize",
-      "artist": "Dale Howard",
-      "bpm": 130,
-      "key": "10A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29173226",
-      "title": "On Lock",
-      "artist": "Dale Howard",
-      "bpm": 132,
-      "key": "8A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29841733",
-      "title": "Bottles",
-      "artist": "Gabss, Balanka",
-      "bpm": 130,
-      "key": "2B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28490349",
-      "title": "Make You Fight",
-      "artist": "Chris Lake, ATRIP",
-      "bpm": 131,
-      "key": "6A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29497072",
-      "title": "Bad B$tch",
-      "artist": "Dox, DvirNuns",
-      "bpm": 126,
-      "key": "9B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30022480",
-      "title": "Double The Funk",
-      "artist": "Joe Thomas (UK)",
-      "bpm": 128,
-      "key": "12B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30012152",
-      "title": "Party Time (feat. Aatig)",
-      "artist": "Tiga, Chris Lake, AYYBO, Aatig",
-      "bpm": 127,
-      "key": "4B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29762431",
-      "title": "Feel The XTC",
-      "artist": "Max Styler",
-      "bpm": 130,
-      "key": "9A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:20601589",
-      "title": "London's On Fire",
-      "artist": "Audio Bullys, Chris Lorenzo, Max Styler",
-      "bpm": 130,
-      "key": "10B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30212546",
-      "title": "Make It Rain",
-      "artist": "Darmon",
-      "bpm": 125,
-      "key": "10B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30203825",
-      "title": "Break Your Back",
-      "artist": "AMMIL",
-      "bpm": 131,
-      "key": "6B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29762432",
-      "title": "Templo Disko",
-      "artist": "Max Styler",
-      "bpm": 126,
-      "key": "12B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:20803176",
-      "title": "Make Believe",
-      "artist": "Luke Dean, Omar+",
-      "bpm": 133,
-      "key": "2A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29128474",
-      "title": "Blue Oyster",
-      "artist": "Sil, Rue Jay",
-      "bpm": 128,
-      "key": "7A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29854443",
-      "title": "Save My Soul",
-      "artist": "Kidoo, Rushin'",
-      "bpm": 130,
-      "key": "5B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29316520",
-      "title": "Invisible",
-      "artist": "Jazzy, Chris Lorenzo",
-      "bpm": 130,
-      "key": "2A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28473388",
-      "title": "Insane",
-      "artist": "Shermanology",
-      "bpm": 127,
-      "key": "7A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:21309496",
-      "title": "Fancy $hit",
-      "artist": "CID, Taylr Renee",
-      "bpm": 129,
-      "key": "7B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29897854",
-      "title": "Work",
-      "artist": "Gabss",
-      "bpm": 130,
-      "key": "4B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29224355",
-      "title": "Get Funky, Get Down",
-      "artist": "JØRD",
-      "bpm": 125,
-      "key": "9B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30235180",
-      "title": "Loco Luck",
-      "artist": "REBRN, Ben Lipshitz",
-      "bpm": 126,
-      "key": "8B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30080013",
-      "title": "Back Into Time",
-      "artist": "Simon Ray, Pavel Pasha, NATÜRA (IT)",
-      "bpm": 130,
-      "key": "3A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30188291",
-      "title": "Bad Bitch",
-      "artist": "HUGEL, Sexyy Red, Gatano",
-      "bpm": 125,
-      "key": "6B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:20572171",
-      "title": "Lipstick",
-      "artist": "Alaia & Gallo",
-      "bpm": 128,
-      "key": "7A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:16771427",
-      "title": "Drugs From Amsterdam",
-      "artist": "Mau P",
-      "bpm": 125,
-      "key": "5B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30201787",
-      "title": "Music Please",
-      "artist": "Detlef",
-      "bpm": 130,
-      "key": "9A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30116168",
-      "title": "Loco Stop",
-      "artist": "Ammo Avenue",
-      "bpm": 130,
-      "key": "5A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:19589648",
-      "title": "MERTHER",
-      "artist": "Mau P",
-      "bpm": 128,
-      "key": "4A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29762430",
-      "title": "Close My Eyes",
-      "artist": "Max Styler",
-      "bpm": 128,
-      "key": "7B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29762429",
-      "title": "Uh Oh! (feat. Benni Ola)",
-      "artist": "Max Styler, Benni Ola",
-      "bpm": 128,
-      "key": "6A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29490200",
-      "title": "Rumpta",
-      "artist": "Solomun, Skrillex",
-      "bpm": 128,
-      "key": "9B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29182936",
-      "title": "F To This Beat",
-      "artist": "Balanka",
-      "bpm": 128,
-      "key": "12A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28677559",
-      "title": "Masterplan",
-      "artist": "Prospa",
-      "bpm": 129,
-      "key": "5A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:23894453",
-      "title": "Shepard's Tone",
-      "artist": "LUCH",
-      "bpm": 123,
-      "key": "7B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28721585",
-      "title": "Time",
-      "artist": "Hot Since 82, Kuuda",
-      "bpm": 124,
-      "key": "9A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30145603",
-      "title": "ALL DAY ALL NIGHT",
-      "artist": "Kamino",
-      "bpm": 134,
-      "key": "6B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29779710",
-      "title": "Super Hot",
-      "artist": "Marco Lys, Kevcody, Michael Ekow",
-      "bpm": 130,
-      "key": "6A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28780439",
-      "title": "Bad Wolf",
-      "artist": "Michael Bibi",
-      "bpm": 131,
-      "key": "4B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:20728080",
-      "title": "POM",
-      "artist": "Chico Rose (NL)",
-      "bpm": 130,
-      "key": "5B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29718173",
-      "title": "Keep Control",
-      "artist": "Kyle Watson",
-      "bpm": 131,
-      "key": "9B",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29313203",
-      "title": "Got a Feeling",
-      "artist": "After Midnight, Matroda, San Pacho",
-      "bpm": 132,
-      "key": "4A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:28264911",
-      "title": "Strong Rhyme",
-      "artist": "Bushbaby, Riordan",
-      "bpm": 133,
-      "key": "7A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:18257468",
-      "title": "Show Me Love",
-      "artist": "HELLMATE, Santiago & Carlitos, Chantal Lewis-Brown",
-      "bpm": 128,
-      "key": "8A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29568067",
-      "title": "Wish",
-      "artist": "Mat Eclair",
-      "bpm": 133,
-      "key": "5A",
-      "genre": "Tech House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30094423",
-      "title": "Life Is My Teacher",
-      "artist": "Miss Kittin",
-      "bpm": 122,
-      "key": "2B",
-      "genre": "Progressive House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29848987",
-      "title": "In Deep",
-      "artist": "DAVI",
-      "bpm": 125,
-      "key": "6B",
-      "genre": "Progressive House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29988957",
-      "title": "Natural Blues (TECIE)",
-      "artist": "Moby, BLOND:ISH, Kiko Franco, Jacob Lusk",
-      "bpm": 126,
-      "key": "3A",
-      "genre": "Progressive House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29899953",
-      "title": "Visitor",
-      "artist": "Quivver",
-      "bpm": 124,
-      "key": "5A",
-      "genre": "Progressive House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30075956",
-      "title": "Too High",
-      "artist": "Marsh",
-      "bpm": 126,
-      "key": "12A",
-      "genre": "Progressive House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30259281",
-      "title": "Homeboy",
-      "artist": "Khen",
-      "bpm": 124,
-      "key": "5A",
-      "genre": "Progressive House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30243593",
-      "title": "Sabata",
-      "artist": "Alex O'Rion, Zankee Gulati",
-      "bpm": 121,
-      "key": "10B",
-      "genre": "Progressive House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29899952",
-      "title": "Deception",
-      "artist": "Quivver",
-      "bpm": 124,
-      "key": "10B",
-      "genre": "Progressive House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30039232",
-      "title": "Hocu Pocu",
-      "artist": "Jamie Stevens, Kasey Taylor",
-      "bpm": 123,
-      "key": "4A",
-      "genre": "Progressive House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29455272",
-      "title": "Color Divino",
-      "artist": "Ezequiel Arias, FJL",
-      "bpm": 124,
-      "key": "6B",
-      "genre": "Progressive House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:30185353",
-      "title": "Placebo",
-      "artist": "Guy J",
-      "bpm": 122,
-      "key": "9B",
-      "genre": "Progressive House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29849640",
-      "title": "Can You Flow",
-      "artist": "Dilby",
-      "bpm": 125,
-      "key": "10B",
-      "genre": "Progressive House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29854171",
-      "title": "Iguana",
-      "artist": "Maze 28",
-      "bpm": 122,
-      "key": "5B",
-      "genre": "Progressive House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29455268",
-      "title": "So Many Stars",
-      "artist": "Ezequiel Arias",
-      "bpm": 123,
-      "key": "2B",
-      "genre": "Progressive House",
-      "source": "catalog"
-    },
-    {
-      "id": "bp:29409567",
-      "title": "Mercury & Solace",
-      "artist": "Jan Johnston, BT",
-      "bpm": 128,
-      "key": "3A",
-      "genre": "Progressive House",
       "source": "catalog"
     }
   ]
