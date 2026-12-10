@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T18:12:02.865Z",
+  "updatedAt": "2026-12-10T21:50:37.621Z",
   "source": "volumo",
   "strategy": "volumo-chart",
   "tracks": [
@@ -374,16 +374,6 @@
       "source": "catalog"
     },
     {
-      "id": "vl:6688035",
-      "title": "Into Your Soul (Extended Mix)",
-      "artist": "Marvin Sykes",
-      "bpm": 128,
-      "key": "6A",
-      "genre": "House",
-      "duration": 331,
-      "source": "catalog"
-    },
-    {
       "id": "vl:6434160",
       "title": "Do What You Like (Extended Mix)",
       "artist": "Tommy Vee, Keller",
@@ -491,6 +481,16 @@
       "key": "8A",
       "genre": "House",
       "duration": 321,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6466296",
+      "title": "Samba Love (Extended Mix)",
+      "artist": "Amedeo Picone",
+      "bpm": 128,
+      "key": "11A",
+      "genre": "House",
+      "duration": 337,
       "source": "catalog"
     },
     {
@@ -994,16 +994,6 @@
       "source": "catalog"
     },
     {
-      "id": "vl:6414228",
-      "title": "Walking On A Dream (Extended Mix)",
-      "artist": "DE SOFFER, Simon Ellis",
-      "bpm": 123,
-      "key": "4A",
-      "genre": "Nu-Disco / Soul / Funk",
-      "duration": 300,
-      "source": "catalog"
-    },
-    {
       "id": "vl:6735326",
       "title": "Love Will Save The Day (Extended Mix)",
       "artist": "Re-Tide",
@@ -1314,16 +1304,6 @@
       "source": "catalog"
     },
     {
-      "id": "vl:6270402",
-      "title": "Sweet Disposition (Extended Mix)",
-      "artist": "Alex Gewer",
-      "bpm": 124,
-      "key": "10A",
-      "genre": "Nu-Disco / Soul / Funk",
-      "duration": 327,
-      "source": "catalog"
-    },
-    {
       "id": "vl:6679858",
       "title": "Little Monster (40 Thieves Version)",
       "artist": "Marshall Watson",
@@ -1491,6 +1471,26 @@
       "key": "6A",
       "genre": "Nu-Disco / Soul / Funk",
       "duration": 206,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6810452",
+      "title": "On The Move feat. Venessa Jackson (Extended Mix)",
+      "artist": "Birdee, Venessa Jackson",
+      "bpm": 122,
+      "key": "8B",
+      "genre": "Nu-Disco / Soul / Funk",
+      "duration": 413,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6499212",
+      "title": "Longing To Know (Original Mix)",
+      "artist": "Sammy Deuce",
+      "bpm": 122,
+      "key": "8A",
+      "genre": "Nu-Disco / Soul / Funk",
+      "duration": 411,
       "source": "catalog"
     },
     {
@@ -4237,7 +4237,7 @@
       "id": "vl:6122908",
       "title": "Thru My Mind (Extended)",
       "artist": "Sensu",
-      "bpm": 70,
+      "bpm": 140,
       "key": "9A",
       "genre": "UK Garage / 2-Step",
       "duration": 206,
@@ -4347,7 +4347,7 @@
       "id": "vl:6616197",
       "title": "Break Cycle (Original Mix)",
       "artist": "Kassian",
-      "bpm": 69,
+      "bpm": 139,
       "key": "5A",
       "genre": "UK Garage / 2-Step",
       "duration": 311,
@@ -4377,7 +4377,7 @@
       "id": "vl:6440763",
       "title": "Halls (Original Mix)",
       "artist": "Průvan",
-      "bpm": 67,
+      "bpm": 135,
       "key": "8B",
       "genre": "UK Garage / 2-Step",
       "duration": 334,
@@ -4514,26 +4514,6 @@
       "source": "catalog"
     },
     {
-      "id": "vl:6557901",
-      "title": "All Eyes On Me (Extended Mix)",
-      "artist": "KOYENGA",
-      "bpm": 123,
-      "key": "11A",
-      "genre": "Organic House",
-      "duration": 298,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6688040",
-      "title": "In A Dream (Artic White Extended Remix)",
-      "artist": "Mallin",
-      "bpm": 122,
-      "key": "11A",
-      "genre": "Organic House",
-      "duration": 426,
-      "source": "catalog"
-    },
-    {
       "id": "vl:6566992",
       "title": "Hot Casa (Original Mix)",
       "artist": "Greg Ochman",
@@ -4584,16 +4564,6 @@
       "source": "catalog"
     },
     {
-      "id": "vl:6014613",
-      "title": "Paradigm (Extended Mix)",
-      "artist": "Artic White",
-      "bpm": 123,
-      "key": "6B",
-      "genre": "Organic House",
-      "duration": 444,
-      "source": "catalog"
-    },
-    {
       "id": "vl:6701163",
       "title": "Trippo (Extended Mix)",
       "artist": "Bonafique, KADI (IL)",
@@ -4601,16 +4571,6 @@
       "key": "11A",
       "genre": "Organic House",
       "duration": 386,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6414026",
-      "title": "In A Dream (Extended Mix)",
-      "artist": "Mallin",
-      "bpm": 122,
-      "key": "12B",
-      "genre": "Organic House",
-      "duration": 397,
       "source": "catalog"
     },
     {
@@ -4764,16 +4724,6 @@
       "source": "catalog"
     },
     {
-      "id": "vl:6486840",
-      "title": "Karma (Extended Mix)",
-      "artist": "Kevin McKay",
-      "bpm": 122,
-      "key": "7B",
-      "genre": "Organic House",
-      "duration": 413,
-      "source": "catalog"
-    },
-    {
       "id": "vl:6633480",
       "title": "Bahia (Original Mix)",
       "artist": "Gili Golomb",
@@ -4804,16 +4754,6 @@
       "source": "catalog"
     },
     {
-      "id": "vl:6328713",
-      "title": "Everything You Do (Extended Mix)",
-      "artist": "Ridney, Kevin McKay",
-      "bpm": 122,
-      "key": "7A",
-      "genre": "Organic House",
-      "duration": 348,
-      "source": "catalog"
-    },
-    {
       "id": "vl:6793750",
       "title": "Furnace Creek (Extended Mix)",
       "artist": "Tim Green",
@@ -4831,16 +4771,6 @@
       "key": "4A",
       "genre": "Organic House",
       "duration": 452,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6414189",
-      "title": "I Disappear Again (Extended Mix)",
-      "artist": "Kevin McKay, AJIM",
-      "bpm": 124,
-      "key": "12A",
-      "genre": "Organic House",
-      "duration": 298,
       "source": "catalog"
     },
     {
@@ -4901,16 +4831,6 @@
       "key": "7A",
       "genre": "Organic House",
       "duration": 432,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6286930",
-      "title": "Sometimes I Fall (Extended Mix) (Extended Mix)",
-      "artist": "URSOLEO",
-      "bpm": 124,
-      "key": "3A",
-      "genre": "Organic House",
-      "duration": 410,
       "source": "catalog"
     },
     {
@@ -4991,6 +4911,86 @@
       "key": "9A",
       "genre": "Organic House",
       "duration": 415,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6633481",
+      "title": "Bahia (Chaim Remix)",
+      "artist": "Gili Golomb",
+      "bpm": 127,
+      "key": "8A",
+      "genre": "Organic House",
+      "duration": 309,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6220054",
+      "title": "Get Loose",
+      "artist": "Full.K",
+      "bpm": 120,
+      "key": "4A",
+      "genre": "Organic House",
+      "duration": 442,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6046466",
+      "title": "Fake Charmer (Extended Mix)",
+      "artist": "The Oddness, Ohm Collective",
+      "bpm": 120,
+      "key": "7A",
+      "genre": "Organic House",
+      "duration": 376,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6542506",
+      "title": "Indigo (Extended Mix)",
+      "artist": "KOYENGA",
+      "bpm": 122,
+      "key": "9A",
+      "genre": "Organic House",
+      "duration": 355,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6410230",
+      "title": "Dale",
+      "artist": "Joseph Kaz, Massio",
+      "bpm": 122,
+      "key": "6A",
+      "genre": "Organic House",
+      "duration": 311,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6557196",
+      "title": "Formentera",
+      "artist": "P1lgr1ms",
+      "bpm": 122,
+      "key": "7A",
+      "genre": "Organic House",
+      "duration": 448,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6488129",
+      "title": "Feel The Love (Extended Mix)",
+      "artist": "Double Touch",
+      "bpm": 123,
+      "key": "7A",
+      "genre": "Organic House",
+      "duration": 381,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6257452",
+      "title": "The Happy Hour (Original Mix)",
+      "artist": "Casnik, Gaston Perez",
+      "bpm": 121,
+      "key": "8A",
+      "genre": "Organic House",
+      "duration": 397,
       "source": "catalog"
     },
     {
@@ -5337,7 +5337,7 @@
       "id": "vl:5913715",
       "title": "I Will Make U Dance (Extended)",
       "artist": "Earth from Space, Lobsta B, Whizzkid",
-      "bpm": 77,
+      "bpm": 155,
       "key": "8A",
       "genre": "Neo Rave / Hard House / Hard Dance",
       "duration": 241,
@@ -5537,7 +5537,7 @@
       "id": "vl:5993057",
       "title": "Beat Fckr",
       "artist": "Resheto",
-      "bpm": 77,
+      "bpm": 155,
       "key": "4A",
       "genre": "Hard Techno",
       "duration": 322,
@@ -5547,7 +5547,7 @@
       "id": "vl:6012151",
       "title": "Arena Conqueror",
       "artist": "Fantasm",
-      "bpm": 80,
+      "bpm": 160,
       "key": "5A",
       "genre": "Hard Techno",
       "duration": 306,
@@ -5887,7 +5887,7 @@
       "id": "vl:6379868",
       "title": "Know Your Place (Original Mix)",
       "artist": "Siwotha You, Toph (US)",
-      "bpm": 80,
+      "bpm": 160,
       "key": "4B",
       "genre": "Hard Techno",
       "duration": 300,
@@ -5937,7 +5937,7 @@
       "id": "vl:6545053",
       "title": "Black Eyes (Extended Mix)",
       "artist": "Nusha, Akoriz",
-      "bpm": 77,
+      "bpm": 155,
       "key": "8B",
       "genre": "Hard Techno",
       "duration": 354,
@@ -6107,7 +6107,7 @@
       "id": "vl:6257625",
       "title": "Lessons (Original Mix)",
       "artist": "Zach Murray",
-      "bpm": 67,
+      "bpm": 135,
       "key": "7A",
       "genre": "Electro (Classic / Detroit)",
       "duration": 359,
@@ -6197,7 +6197,7 @@
       "id": "vl:6532543",
       "title": "Gyroskooppi",
       "artist": "RV820",
-      "bpm": 67,
+      "bpm": 134,
       "key": "7A",
       "genre": "Electro (Classic / Detroit)",
       "duration": 279,
@@ -7637,7 +7637,7 @@
       "id": "vl:6191429",
       "title": "Eternity (Intro Mix)",
       "artist": "Hollen",
-      "bpm": 71,
+      "bpm": 142,
       "key": "4A",
       "genre": "DJ Tools",
       "duration": 101,
@@ -7647,7 +7647,7 @@
       "id": "vl:6441569",
       "title": "Bringin&#x27; It Back (Acapella)",
       "artist": "Audio Jacker",
-      "bpm": 126,
+      "bpm": 125,
       "key": "6A",
       "genre": "DJ Tools",
       "duration": 119,
@@ -7917,7 +7917,7 @@
       "id": "vl:5603839",
       "title": "Meticulous Speed (Intro Mix)",
       "artist": "Hollen",
-      "bpm": 94,
+      "bpm": 141,
       "key": "5A",
       "genre": "DJ Tools",
       "duration": 95,
@@ -7937,7 +7937,7 @@
       "id": "vl:6030862",
       "title": "SKETCH #11 (Original Mix)",
       "artist": "Tarkno, Remco Beekwilder",
-      "bpm": 111,
+      "bpm": null,
       "key": "9B",
       "genre": "DJ Tools",
       "duration": 111,
@@ -7977,7 +7977,7 @@
       "id": "vl:5650126",
       "title": "Show Me feat. Drea (Show Me Acapella)",
       "artist": "Anthony Pappa, JPA, Drea",
-      "bpm": 171,
+      "bpm": 176,
       "key": "3A",
       "genre": "DJ Tools",
       "duration": 180,
@@ -8457,7 +8457,7 @@
       "id": "vl:6454216",
       "title": "Infinity",
       "artist": "Toal",
-      "bpm": 174,
+      "bpm": 175,
       "key": "6A",
       "genre": "Drum and Bass",
       "duration": 182,
@@ -8574,16 +8574,6 @@
       "source": "catalog"
     },
     {
-      "id": "vl:6583796",
-      "title": "Can&#x27;t Get Enough (Extended Mix)",
-      "artist": "Rem Siman",
-      "bpm": 125,
-      "key": "2A",
-      "genre": "Deep House",
-      "duration": 339,
-      "source": "catalog"
-    },
-    {
       "id": "vl:6269118",
       "title": "Ah Wha",
       "artist": "Okain",
@@ -8681,16 +8671,6 @@
       "key": "2A",
       "genre": "Deep House",
       "duration": 335,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6328614",
-      "title": "On My Mind (Extended Mix)",
-      "artist": "Wicked Traxx Factory",
-      "bpm": 128,
-      "key": "1A",
-      "genre": "Deep House",
-      "duration": 318,
       "source": "catalog"
     },
     {
@@ -8991,6 +8971,26 @@
       "key": "6A",
       "genre": "Deep House",
       "duration": 354,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6053721",
+      "title": "Talk to Me",
+      "artist": "Reto Erni",
+      "bpm": 125,
+      "key": "6A",
+      "genre": "Deep House",
+      "duration": 399,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6484680",
+      "title": "Lost & Confused",
+      "artist": "Benjamin (IT)",
+      "bpm": 130,
+      "key": "10A",
+      "genre": "Deep House",
+      "duration": 359,
       "source": "catalog"
     },
     {
@@ -10744,16 +10744,6 @@
       "source": "catalog"
     },
     {
-      "id": "vl:6120898",
-      "title": "Let The Music (Extended Mix)",
-      "artist": "Gezin",
-      "bpm": 126,
-      "key": "2B",
-      "genre": "Indie Dance / Dark Disco",
-      "duration": 352,
-      "source": "catalog"
-    },
-    {
       "id": "vl:6253655",
       "title": "Let Me See You",
       "artist": "METODI",
@@ -10771,16 +10761,6 @@
       "key": "7B",
       "genre": "Indie Dance / Dark Disco",
       "duration": 308,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6434662",
-      "title": "Sharp Ends (Extended Mix)",
-      "artist": "Juan Brizuela",
-      "bpm": 129,
-      "key": "5A",
-      "genre": "Indie Dance / Dark Disco",
-      "duration": 314,
       "source": "catalog"
     },
     {
@@ -10821,16 +10801,6 @@
       "key": "1A",
       "genre": "Indie Dance / Dark Disco",
       "duration": 313,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6286681",
-      "title": "Got Me Dreamin&#x27; (Extended Mix)",
-      "artist": "Vylow",
-      "bpm": 128,
-      "key": "9A",
-      "genre": "Indie Dance / Dark Disco",
-      "duration": 322,
       "source": "catalog"
     },
     {
@@ -10991,6 +10961,36 @@
       "key": "7A",
       "genre": "Indie Dance / Dark Disco",
       "duration": 328,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6762112",
+      "title": "The Funk",
+      "artist": "Lanka",
+      "bpm": 125,
+      "key": "1A",
+      "genre": "Indie Dance / Dark Disco",
+      "duration": 340,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:5809728",
+      "title": "WHAT! (Extended Mix)",
+      "artist": "Bonafique, Yuvèe",
+      "bpm": 124,
+      "key": "8A",
+      "genre": "Indie Dance / Dark Disco",
+      "duration": 393,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6239980",
+      "title": "Petrichor (Oliver Koletzki Remix)",
+      "artist": "Oliver Koletzki",
+      "bpm": 126,
+      "key": "11A",
+      "genre": "Indie Dance / Dark Disco",
+      "duration": 347,
       "source": "catalog"
     },
     {
@@ -12491,6 +12491,166 @@
       "key": "3A",
       "genre": "Microhouse / Rominimal",
       "duration": 345,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6688035",
+      "title": "Into Your Soul (Extended Mix)",
+      "artist": "Marvin Sykes",
+      "bpm": 128,
+      "key": "6A",
+      "genre": "House",
+      "duration": 331,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6414228",
+      "title": "Walking On A Dream (Extended Mix)",
+      "artist": "DE SOFFER, Simon Ellis",
+      "bpm": 123,
+      "key": "4A",
+      "genre": "Nu-Disco / Soul / Funk",
+      "duration": 300,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6270402",
+      "title": "Sweet Disposition (Extended Mix)",
+      "artist": "Alex Gewer",
+      "bpm": 124,
+      "key": "10A",
+      "genre": "Nu-Disco / Soul / Funk",
+      "duration": 327,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6557901",
+      "title": "All Eyes On Me (Extended Mix)",
+      "artist": "KOYENGA",
+      "bpm": 123,
+      "key": "11A",
+      "genre": "Organic House",
+      "duration": 298,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6688040",
+      "title": "In A Dream (Artic White Extended Remix)",
+      "artist": "Mallin",
+      "bpm": 122,
+      "key": "11A",
+      "genre": "Organic House",
+      "duration": 426,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6014613",
+      "title": "Paradigm (Extended Mix)",
+      "artist": "Artic White",
+      "bpm": 123,
+      "key": "6B",
+      "genre": "Organic House",
+      "duration": 444,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6414026",
+      "title": "In A Dream (Extended Mix)",
+      "artist": "Mallin",
+      "bpm": 122,
+      "key": "12B",
+      "genre": "Organic House",
+      "duration": 397,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6486840",
+      "title": "Karma (Extended Mix)",
+      "artist": "Kevin McKay",
+      "bpm": 122,
+      "key": "7B",
+      "genre": "Organic House",
+      "duration": 413,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6328713",
+      "title": "Everything You Do (Extended Mix)",
+      "artist": "Ridney, Kevin McKay",
+      "bpm": 122,
+      "key": "7A",
+      "genre": "Organic House",
+      "duration": 348,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6414189",
+      "title": "I Disappear Again (Extended Mix)",
+      "artist": "Kevin McKay, AJIM",
+      "bpm": 124,
+      "key": "12A",
+      "genre": "Organic House",
+      "duration": 298,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6286930",
+      "title": "Sometimes I Fall (Extended Mix) (Extended Mix)",
+      "artist": "URSOLEO",
+      "bpm": 124,
+      "key": "3A",
+      "genre": "Organic House",
+      "duration": 410,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6583796",
+      "title": "Can&#x27;t Get Enough (Extended Mix)",
+      "artist": "Rem Siman",
+      "bpm": 125,
+      "key": "2A",
+      "genre": "Deep House",
+      "duration": 339,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6328614",
+      "title": "On My Mind (Extended Mix)",
+      "artist": "Wicked Traxx Factory",
+      "bpm": 128,
+      "key": "1A",
+      "genre": "Deep House",
+      "duration": 318,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6120898",
+      "title": "Let The Music (Extended Mix)",
+      "artist": "Gezin",
+      "bpm": 126,
+      "key": "2B",
+      "genre": "Indie Dance / Dark Disco",
+      "duration": 352,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6434662",
+      "title": "Sharp Ends (Extended Mix)",
+      "artist": "Juan Brizuela",
+      "bpm": 129,
+      "key": "5A",
+      "genre": "Indie Dance / Dark Disco",
+      "duration": 314,
+      "source": "catalog"
+    },
+    {
+      "id": "vl:6286681",
+      "title": "Got Me Dreamin&#x27; (Extended Mix)",
+      "artist": "Vylow",
+      "bpm": 128,
+      "key": "9A",
+      "genre": "Indie Dance / Dark Disco",
+      "duration": 322,
       "source": "catalog"
     },
     {
@@ -19841,166 +20001,6 @@
       "key": "3A",
       "genre": "Minimal / Deep Tech",
       "duration": 392,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6761188",
-      "title": "Informer",
-      "artist": "X-SAI",
-      "bpm": 138,
-      "key": "11A",
-      "genre": "Techno (Peak Time)",
-      "duration": 333,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6760108",
-      "title": "Caveman",
-      "artist": "Santiago Sanchéz",
-      "bpm": 142,
-      "key": "2B",
-      "genre": "Techno (Peak Time)",
-      "duration": 324,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6765115",
-      "title": "Candy hook",
-      "artist": "Wolly",
-      "bpm": 150,
-      "key": "8A",
-      "genre": "Techno (Peak Time)",
-      "duration": 281,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6672566",
-      "title": "Enter the Volt (Extended Mix)",
-      "artist": "Joyhauser, LUCRE",
-      "bpm": 145,
-      "key": "1A",
-      "genre": "Techno (Peak Time)",
-      "duration": 365,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6706768",
-      "title": "Acid in Red (Extended Mix)",
-      "artist": "VYAPI",
-      "bpm": 140,
-      "key": "1A",
-      "genre": "Techno (Peak Time)",
-      "duration": 377,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6758812",
-      "title": "Unborn",
-      "artist": "Ramon Tapia",
-      "bpm": 142,
-      "key": "6A",
-      "genre": "Techno (Peak Time)",
-      "duration": 325,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6748458",
-      "title": "Hornet (Original Mix)",
-      "artist": "Chloé Martinez, Pan-Pot",
-      "bpm": 135,
-      "key": "12B",
-      "genre": "Techno (Peak Time)",
-      "duration": 357,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6761398",
-      "title": "Love Story Short",
-      "artist": "Franz Jäger",
-      "bpm": 136,
-      "key": "12A",
-      "genre": "Techno (Peak Time)",
-      "duration": 354,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6588591",
-      "title": "Time (Extended Mix)",
-      "artist": "Avis Vox",
-      "bpm": 132,
-      "key": "5A",
-      "genre": "Techno (Peak Time)",
-      "duration": 300,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6733896",
-      "title": "Secret Pearl (Original Mix)",
-      "artist": "Lera Foer",
-      "bpm": 140,
-      "key": "9A",
-      "genre": "Techno (Peak Time)",
-      "duration": 320,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6760779",
-      "title": "Keep the Away",
-      "artist": "Nesbit, Dáiríne",
-      "bpm": 145,
-      "key": "6A",
-      "genre": "Techno (Peak Time)",
-      "duration": 370,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6763645",
-      "title": "ACID IN TIME",
-      "artist": "NESBIT",
-      "bpm": 145,
-      "key": "9B",
-      "genre": "Techno (Peak Time)",
-      "duration": 406,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6775097",
-      "title": "Talk (Wehbba Remix)",
-      "artist": "ADRIANNA",
-      "bpm": 138,
-      "key": "5A",
-      "genre": "Techno (Peak Time)",
-      "duration": 326,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6735867",
-      "title": "The Revenge of the 303",
-      "artist": "Moog Conspiracy",
-      "bpm": 142,
-      "key": "5A",
-      "genre": "Techno (Peak Time)",
-      "duration": 346,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6752846",
-      "title": "Unite",
-      "artist": "GEORGE ADI",
-      "bpm": 133,
-      "key": "8A",
-      "genre": "Techno (Peak Time)",
-      "duration": 411,
-      "source": "catalog"
-    },
-    {
-      "id": "vl:6754459",
-      "title": "Hypernova",
-      "artist": "ankai",
-      "bpm": 140,
-      "key": "11A",
-      "genre": "Techno (Peak Time)",
-      "duration": 409,
       "source": "catalog"
     }
   ]
